@@ -17,4 +17,4 @@ roommate-server = "roommate_server.__main__:main"
 include = ["roommate_server*"]
 
 [tool.setuptools.package-data]
-roommate_server = ["content/*.lines"]
+roommate_server = ["content/*/*.lines", "content/*.lines"]
