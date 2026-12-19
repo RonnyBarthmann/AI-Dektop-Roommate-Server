@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roommate-server"
+version = "0.1.0"
+description = "Ollama-compatible fake server: a classic software-NPC brain for the AI Desktop Roommate (no GPU, no LLM)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []          # standard library only
+
+[project.scripts]
+roommate-server = "roommate_server.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["roommate_server*"]
+
+[tool.setuptools.package-data]
+roommate_server = ["content/*.lines"]
