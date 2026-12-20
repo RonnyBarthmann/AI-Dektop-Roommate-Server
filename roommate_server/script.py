@@ -179,6 +179,9 @@ class Script:
     def wear(self, slot: str, style: str, color: Optional[str] = None, color2: Optional[str] = None) -> None:
         if not self.vocab.has_style(slot, style):
             return
+        cur = self.w.wearing.get(slot)
+        if (cur is None and style == "none") or (cur and cur[0] == style and (not color or cur[1] == color)):
+            return
         args = [slot, style] + ([color] if color else []) + ([color2] if color and color2 else [])
         self._add("WEAR " + " ".join(args))
         self.w.do_wear(slot, style, color)

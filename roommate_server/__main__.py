@@ -70,7 +70,8 @@ def main(argv: Optional[List[str]] = None) -> int:
 
     if args.list_scenarios:
         from .brain.scenarios import describe_all
-        print(describe_all())
+        for sid, txt in describe_all():
+            print(f"{sid:10s} {txt}")
         return 0
 
     cfg = Config()
