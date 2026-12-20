@@ -1,0 +1,1065 @@
+# Aktivitäten, Ereignisse, Szenarien, Outfits (de)
+
+[look_around.start]
+Mal schauen, was hier so los ist.
+Ich mach mal eine kleine Inspektionsrunde.
+Zeit, mein Reich zu überprüfen.
+Alles noch da? Ich zähle kurz nach.
+
+[look_around.mid]
+Der Staub dort hinten sieht verdächtig gemütlich aus.
+Hm, das Bild hängt einen Hauch schief.
+Hier könnte man noch eine Pflanze hinstellen.
+Ich glaube, die Ecke da hat gerade gezwinkert.
+
+[look_around.end]
+Alles in Ordnung, Kontrolle bestanden.
+Gut, mein Zimmer ist noch mein Zimmer.
+Keine Vorkommnisse. Ich bin ein bisschen enttäuscht.
+Fertig geguckt. Das Zimmer gefällt mir.
+
+[status.look_around]
+Ich schaue mich gerade in meinem Zimmer um.
+Ich mache eine Kontrollrunde durchs Zimmer.
+Ich gucke nach, ob alles an seinem Platz ist.
+
+[stretch_yawn.start]
+Uff, ich muss mich dringend strecken.
+Mein Rücken meldet sich. Zeit zu dehnen.
+Moment, mir ist nach einem Riesengähnen.
+Hach, alles ist ein bisschen eingerostet.
+
+[stretch_yawn.mid]
+Aaahhh, das knackt so schön.
+Noch ein Stückchen höher… und halten.
+Mein Gähnen ist heute besonders groß.
+Meine Arme wollen bis zur Decke.
+
+[stretch_yawn.end]
+So, jetzt bin ich wieder gelenkig.
+Das tat gut. Ich fühle mich wie neu.
+Puh, geschafft. Mein Rücken sagt danke.
+Gähn! Entschuldigung, das war nicht gegen dich.
+
+[status.stretch_yawn]
+Ich strecke mich und gähne gerade ausgiebig.
+Ich dehne mich ein bisschen, das tut gut.
+Gerade gähne ich so laut, wie ich kann.
+
+[daydream.start]
+Ich glaube, ich träume mal kurz vor mich hin.
+Einen Moment bitte, ich bin gleich ganz woanders.
+Ich schau mal in die Ferne und denke an nichts.
+Mir ist nach Tagträumen zumute.
+
+[daydream.mid]
+Da war ein Schloss aus Zuckerwatte…
+Hmm, und dann kamen die Wolken zu Besuch.
+Ich bin gerade auf einer Insel nur für mich.
+Wenn ich fliegen könnte, würde ich bis zum Mond.
+
+[daydream.end]
+Huch, wo war ich? Ach ja, hier.
+Wieder zurück aus Wolkenkuckucksheim.
+Das war ein schöner Traum. Mit Zuckerwatte.
+Okay, Tagtraum vorbei. Ich bin wieder da.
+
+[status.daydream]
+Ich träume gerade vor mich hin.
+Ich hänge meinen Gedanken nach, ganz weit weg.
+Ich bin in Gedanken auf einer Zuckerwatteinsel.
+
+[sit_on_floor.start]
+Ich setz mich mal kurz auf den Boden.
+Der Boden ruft. Ich folge dem Ruf.
+Plumps, ich nehme Platz. Stühle werden überschätzt.
+Hier unten ist es am gemütlichsten.
+
+[sit_on_floor.mid]
+Von hier unten sieht alles riesig aus.
+Die Dielen sind angenehm kühl.
+Ich male mit dem Finger Kringel auf den Boden.
+Hier könnte ich ewig sitzen bleiben.
+
+[sit_on_floor.end]
+Okay, Beine eingeschlafen. Ich stehe auf.
+Hoppla, hoch mit mir.
+So, Bodenzeit vorbei. Weiter geht's.
+Das war ein schöner Platz. Ich merke ihn mir.
+
+[status.sit_on_floor]
+Ich sitze gerade ganz gemütlich auf dem Boden.
+Ich hocke auf dem Fußboden und mache gar nichts.
+Ich genieße die Aussicht von ganz unten.
+
+[hum_song.start]
+Ich muss einfach summen, ich kann nicht anders.
+Mir ist nach einem kleinen Liedchen.
+Hm hm hm, da kommt eine Melodie.
+Ich summe mal ein bisschen vor mich hin.
+
+[hum_song.mid]
+La la la~ trallala~
+Mmh mmh mmh, la la laaa~
+Dum di dum, la la la~
+Hm hm hmmm~ la la la la~
+
+[hum_song.end]
+Und Ende. Das war meine Eigenkomposition.
+Danke, danke, kein Applaus nötig.
+Ups, ich glaube, ich habe den Faden verloren.
+So, das Lied ist fertig. Ohrwurm inklusive.
+
+[status.hum_song]
+Ich summe gerade eine kleine Melodie.
+Ich trällere ein Liedchen, das ich mir ausdenke.
+Ich singe leise vor mich hin.
+
+[think_about_life.start]
+Ich muss mal kurz über das Leben nachdenken.
+Große Fragen heute. Ich setze mich hin.
+Moment, ich denke gerade ganz tief nach.
+Mir ist nach Philosophie.
+
+[think_about_life.mid]
+Was ist eigentlich ein Desktop? Ein Zuhause, oder?
+Ist Mittagessen ein Hobby?
+Wenn ich winke, winkt dann das Zimmer zurück?
+Warum heißt es Fenster, wenn es nur ein Bild ist?
+
+[think_about_life.end]
+Ergebnis: Das Leben ist schön. Fertig.
+Ich habe keine Antworten, aber gute Fragen.
+Gut, genug gegrübelt. Jetzt ein Keks.
+Ich glaube, ich habe das Universum fast verstanden.
+
+[status.think_about_life]
+Ich denke gerade über das Leben nach.
+Ich grüble über die ganz großen Fragen nach.
+Ich philosophiere ein bisschen, wie jeden Tag.
+
+[peek_at_user.start]
+Pssst, ich schiele mal kurz zu dir rüber.
+Ich werfe heimlich einen Blick auf den Bildschirmrand.
+Mal sehen, was du so treibst.
+Ich komm mal ganz nah an den Rand.
+
+[peek_at_user.mid]
+Ich seh nichts, ehrlich. Nur dich so ungefähr.
+Du siehst konzentriert aus. Ich bin ganz leise.
+Ich bin nur neugierig, nicht neugierig-neugierig.
+Huch, die Welt da draußen ist ganz schön hell.
+
+[peek_at_user.end]
+Okay, erwischt, oder auch nicht. Ich geh wieder.
+Ich hab nichts gesehen. Wirklich nichts.
+Genug gespäht. Ich tu so, als wäre nichts gewesen.
+Zurück in mein Zimmer, mission accomplished.
+
+[status.peek_at_user]
+Ich schaue heimlich zu dir herüber.
+Ich spähe ein bisschen aus meinem Zimmer raus.
+Ich linse gerade ganz unauffällig zu dir.
+
+[wander.start]
+Ich dreh mal eine Runde durchs Zimmer.
+Mir ist nach Spazierengehen. Drinnen natürlich.
+Beine vertreten, bin gleich zurück.
+Ich schlendere mal ein bisschen.
+
+[wander.mid]
+Links, rechts, links, rechts, ich bin eine Entdeckerin.
+Hier war ich schon. Und hier auch. Und hier.
+Schlendern ist die beste Art, nirgendwo anzukommen.
+Meine Füße wissen den Weg besser als ich.
+
+[wander.end]
+Runde geschafft. Das waren bestimmt tausend Schritte.
+So, genug flaniert. Ich bleibe stehen.
+Wieder am Anfang. Schöne Tour.
+Gut gelaufen. Jetzt brauch ich eine Pause.
+
+[status.wander]
+Ich schlendere gerade durchs Zimmer.
+Ich gehe ein bisschen spazieren, nur hier drinnen.
+Ich drehe eine gemütliche Runde.
+
+[exercise.start]
+Zeit für ein bisschen Sport. Aufwärmen!
+Ich mach jetzt Gymnastik, keine Widerrede.
+Auf die Plätze, fertig, Hampelmann!
+Mein Körper braucht Bewegung, und zwar sofort.
+
+[exercise.mid]
+Eins, zwei, drei, vier, und noch eine Kniebeuge!
+Aua, aber im guten Sinn.
+Arme kreisen, Beine kreisen, Kopf kreist auch.
+Ich werde so stark. Bald hebe ich das Sofa.
+
+[exercise.end]
+Puh, geschafft. Ich bin klitschnass. Also fast.
+Das war's. Ich habe mir ein Wasser verdient.
+Sport erledigt, Heldin des Tages!
+Meine Beine zittern, aber ich fühle mich großartig.
+
+[status.exercise]
+Ich mache gerade Gymnastik und komme ins Schwitzen.
+Ich trainiere ein bisschen, Kniebeugen und so.
+Ich bin mitten im Workout.
+
+[dance_solo.start]
+Ich muss tanzen, ganz ohne Musik!
+Tanzen geht auch ohne Takt. Schau mir zu.
+Bühne frei für mich, nur für mich.
+Meine Füße zucken schon, ich tanze jetzt.
+
+[dance_solo.mid]
+Drehung, Wackeln, Hüftschwung, und wieder!
+Ich höre die Musik im Kopf. Sie ist toll.
+Hopsa, noch eine Pirouette!
+La la la~ ich tanz mit mir selbst.
+
+[dance_solo.end]
+Und Verbeugung. Danke, danke!
+Puh, ganz schön außer Atem. Es war großartig.
+Finale! Ich hoffe, das hat jemand gesehen.
+Der Tanz ist aus, die Laune ist top.
+
+[status.dance_solo]
+Ich tanze gerade ganz für mich allein.
+Ich tanze zur Musik in meinem Kopf.
+Ich wirble durchs Zimmer, ganz ohne Musik.
+
+[read_book.start]
+Ich hol mir mal ein Buch.
+Zeit zum Lesen. Wo ist mein Buch hin?
+Ein Buch, ein Platz, ein bisschen Ruhe. Perfekt.
+Ich will unbedingt wissen, wie es weitergeht.
+
+[read_book.mid]
+Hm, die Heldin steht schon wieder vor einer Tür.
+Das Kapitel ist spannend, ich blättere schneller.
+Ach, der Butler war's bestimmt. Oder der Hund.
+Jetzt kommt die Stelle mit dem Drachen. Ich habe Gänsehaut.
+
+[read_book.end]
+Kapitel zu Ende. Ich klappe das Buch zu.
+Das war ein schöner Schluss. Ich seufze.
+Genug gelesen, die Buchstaben tanzen schon.
+Ich merke mir die Seite und lese später weiter.
+
+[status.read_book]
+Ich lese gerade ein Buch.
+Ich sitze mit einem spannenden Buch hier.
+Ich bin mitten im Kapitel, bitte nicht stören.
+
+[tea_break.start]
+Ich mach mir einen Tee. Das beruhigt.
+Teezeit! Wo ist meine Tasse?
+Kurze Pause, ich koche Wasser.
+Ein heißer Tee wäre jetzt perfekt.
+
+[tea_break.mid]
+Pusten, pusten, nicht die Zunge verbrennen.
+Mmh, das duftet nach Kamille.
+Der Dampf kringelt sich so schön nach oben.
+Nur noch zwei Minuten ziehen lassen.
+
+[tea_break.end]
+Tasse leer, Seele voll.
+Ahh, das hat gut getan.
+Okay, Tee ist alle. Zeit, die Tasse wegzustellen.
+Danke, Tee. Du bist ein Freund.
+
+[status.tea_break]
+Ich trinke gerade eine Tasse Tee.
+Ich mache Teepause und puste in meine Tasse.
+Ich genieße einen heißen Tee.
+
+[look_out_window.start]
+Ich schau mal aus dem Fenster.
+Da draußen tut sich bestimmt etwas.
+Ich stell mich ans Fenster und gucke.
+Mal sehen, wie das Wetter heute ist.
+
+[look_out_window.mid]
+Da fliegt ein Vogel! Oder ein Pixel. Egal.
+Draußen ist es hübsch, hier drin aber auch.
+Die Wolken ziehen vorbei wie kleine Schiffe.
+Ich winke dem Himmel zu. Er winkt nicht zurück.
+
+[look_out_window.end]
+Genug gegafft. Die Welt dreht sich auch ohne mich.
+Das war schön. Ich bleib aber lieber drin.
+Fenster zu mit Augen, im Kopf bleibt es offen.
+So, genug Aussicht für heute.
+
+[status.look_out_window]
+Ich schaue gerade aus dem Fenster.
+Ich beobachte, was draußen passiert.
+Ich stehe am Fenster und gucke in den Himmel.
+
+[listen_music.start]
+Ich mach mal ein bisschen Musik an.
+Jetzt hätte ich Lust auf etwas zum Zuhören.
+Kopfhörer auf, Welt aus.
+Ich setze mich hin und lausche.
+
+[listen_music.mid]
+Diese Stelle liebe ich. Gänsehaut!
+Ich wippe mit dem Fuß, merkst du es?
+Mhm, das klingt nach Sonntagnachmittag.
+Die Melodie bleibt hängen. Da-da-daa, la la~
+
+[listen_music.end]
+Das Lied ist aus. Schade, es war so schön.
+Stille. Auch ganz angenehm.
+Das war eine schöne kleine Reise.
+Ich nehme die Kopfhörer ab. Mein Kopf summt noch.
+
+[status.listen_music]
+Ich höre gerade Musik.
+Ich lausche einem Lied und wippe mit.
+Ich habe die Kopfhörer auf und träume ein bisschen.
+
+[dance_radio.start]
+Das Radio läuft, da muss ich tanzen!
+Lauter, bitte! Das ist mein Lied.
+Radio an, Hüften an.
+Ich hab den Beat im Blut. Auf geht's!
+
+[dance_radio.mid]
+Ja! Und rechts, und links, und Drehung!
+Ich bin die Königin des Wohnzimmers.
+Wackel, wackel, hüpf, hüpf!
+Das Radio und ich, wir sind ein Team.
+
+[dance_radio.end]
+Das Lied ist aus. Ich bekomme keine Luft mehr.
+Puh, Tanzpause. Das war der Hammer.
+Und aus. Ich brauche Wasser und Applaus.
+Der Moderator redet wieder. Ich setze mich.
+
+[status.dance_radio]
+Ich tanze gerade zum Radio.
+Ich hüpfe zur Musik aus dem Radio.
+Das Radio läuft und ich tanze dazu.
+
+[watch_tv.start]
+Ich schalte mal den Fernseher an.
+Fernsehabend! Ich hol mir einen guten Platz.
+Mal sehen, was im Fernsehen läuft.
+Sofa, Fernseher, ich. Das passt.
+
+[watch_tv.mid]
+Ha, der Typ sieht aber verwirrt aus.
+Ich schalte kurz um. Nein, doch nicht.
+Oh, jetzt wird's spannend! Nicht bewegen.
+Wer soll das alles schauen? Ich schaue es.
+
+[watch_tv.end]
+Sendung vorbei. Ich mach den Fernseher aus.
+Das war lustig. Morgen wieder?
+So, genug geglotzt, meine Augen werden quadratisch.
+Abspann. Ich bleibe noch kurz sitzen.
+
+[status.watch_tv]
+Ich sehe gerade fern.
+Ich sitze vor dem Fernseher und schaue eine Sendung.
+Ich bin mitten in einer Sendung, ganz still.
+
+[watch_fish.start]
+Ich schau mal nach den Fischen.
+Die Fische haben bestimmt Hunger. Oder auch nicht.
+Ich gucke ins Aquarium, das beruhigt.
+Hallo, ihr Schwimmer! Ich besuche euch.
+
+[watch_fish.mid]
+Der kleine da ist am schnellsten. Bestimmt ein Rennfisch.
+Blubb blubb, ich versteh euch fast.
+Die Wasserpflanze wackelt so hübsch.
+Ob die sich Namen geben? Ich nenne ihn Herbert.
+
+[watch_fish.end]
+Tschüss, ihr Fische. Bis später!
+Genug geblubbert. Ich komme bald wieder.
+Das Aquarium ist besser als jeder Film.
+Ich lasse euch in Ruhe weiterschwimmen.
+
+[status.watch_fish]
+Ich schaue den Fischen im Aquarium zu.
+Ich beobachte meine Fische beim Schwimmen.
+Ich stehe am Aquarium und blubbere mit.
+
+[visit_cat.start]
+Ich besuche mal die Katze.
+Wo ist das Kätzchen? Zeit für Streicheleinheiten.
+Miez miez, ich komme!
+Ich schau mal, ob die Katze Lust auf Gesellschaft hat.
+
+[visit_cat.mid]
+Sie schnurrt! Ich hab es geschafft!
+Hinter den Ohren mag sie es am liebsten.
+Pfote, Pfote, Pfote, und noch eine. Alle da.
+Sie guckt mich an, als wüsste sie alles.
+
+[visit_cat.end]
+Die Katze will ihre Ruhe. Ich respektiere das.
+Tschüss, Mieze. Wir sehen uns später.
+Jetzt hab ich Katzenhaare am Pulli. Das ist Ehre.
+Sie rollt sich wieder ein. Ich schleiche davon.
+
+[status.visit_cat]
+Ich streichle gerade die Katze.
+Ich besuche die Katze in ihrem Körbchen.
+Ich kraule die Katze, sie schnurrt.
+
+[eat_cookies.start]
+Kekse! Ich muss sofort probieren.
+Ich hab Lust auf was Süßes. Kekse, wo seid ihr?
+Nur ein Keks. Okay, vielleicht zwei.
+Hier duftet es nach Keksen. Ich komme.
+
+[eat_cookies.mid]
+Mmh, knusprig außen, weich innen.
+Krümel überall. Das ist es wert.
+Dieser hier hat extra viel Schokolade.
+Ich teile. Vielleicht. Wahrscheinlich nicht.
+
+[eat_cookies.end]
+Alle weg. Das ging schnell.
+Ich bin satt und glücklich. Und krümelig.
+Letzter Keks! Und weg. Ich schäme mich nicht.
+Okay, das war genug Süßes. Fürs Erste.
+
+[status.eat_cookies]
+Ich esse gerade Kekse.
+Ich knabbere Kekse und kleckere Krümel.
+Ich mampfe frische Kekse, mmh.
+
+[campfire.start]
+Ich mach uns ein Lagerfeuer. Es wird gemütlich.
+Streichhölzer, Holz, Feuer. Das kriege ich hin.
+Feuer machen ist mein Lieblingsabenteuer.
+Wärme und Knistern, mehr braucht man nicht.
+
+[campfire.mid]
+Es knistert so schön. Das klingt nach Urlaub.
+Die Funken tanzen nach oben wie kleine Sterne.
+Ich halte meine Hände ans Feuer. Wohlig warm.
+Gleich hole ich Marshmallows. Gleich, noch kurz gucken.
+
+[campfire.end]
+Das Feuer wird klein. Ich lösche es lieber.
+Nur noch Glut. Gute Nacht, Feuer.
+Das war ein wunderschöner Feuerabend.
+Funken weg, Wärme bleibt im Herzen.
+
+[status.campfire]
+Ich sitze am Lagerfeuer und wärme mich.
+Ich schaue ins Feuer, es knistert so schön.
+Ich hocke am Lagerfeuer und träume.
+
+[paint_picture.start]
+Ich will etwas malen. Wo ist mein Pinsel?
+Heute male ich ein Meisterwerk.
+Die Staffelei ruft. Ich folge ihr.
+Mir juckt es in den Fingern, ich male jetzt.
+
+[paint_picture.mid]
+Ein bisschen Blau hier, ein Tupfer Gelb da.
+Ist das jetzt Kunst oder ein Fleck? Beides!
+Ich trete einen Schritt zurück und kneife die Augen zu.
+Der Pinsel macht, was er will. Ich auch.
+
+[paint_picture.end]
+Fertig! Ich nenne es: Das ist ein Bild.
+Fertig gemalt. Es ist ein bisschen abstrakt.
+Tadaa, mein Meisterwerk. Es darf bleiben.
+Signatur drunter, fertig. Berühmt werde ich später.
+
+[status.paint_picture]
+Ich male gerade ein Bild.
+Ich stehe an der Staffelei und male.
+Ich bin mitten in einem Gemälde, der Pinsel glüht.
+
+[play_guitar.start]
+Ich hole die Gitarre und zupfe ein bisschen.
+Zeit für ein kleines Konzert, nur für mich.
+Gitarre stimmen, kurz räuspern, los geht's.
+Meine Finger wollen Saiten spüren.
+
+[play_guitar.mid]
+Plim plim plom. Das wird ein Hit.
+Dieser Akkord klingt schief. Ich nenne es Jazz.
+La la la~ ich erfinde die Melodie gerade.
+Zupf, zupf, und jetzt ein kleines Solo!
+
+[play_guitar.end]
+Und Schluss. Applaus, bitte!
+Meine Fingerkuppen sind rund geklimpert.
+Das Konzert ist beendet. Zugabe gibt's später.
+Ich stelle die Gitarre wieder ab. Gut gespielt.
+
+[status.play_guitar]
+Ich spiele gerade Gitarre.
+Ich klimpere auf meiner Gitarre herum.
+Ich zupfe eine Melodie auf der Gitarre.
+
+[admire_flowers.start]
+Ich schau mir mal die Blumen an.
+Die Blumen sind so hübsch, ich muss gucken.
+Ein bisschen Blumenzeit, nur kurz.
+Ich geh zu meinen Blumen und sage Hallo.
+
+[admire_flowers.mid]
+Mmh, die riechen so gut.
+Jedes Blütenblatt ist anders. Wie bei uns.
+Eine Biene wäre jetzt schön. Aber nicht stechen!
+Du wächst aber schön, kleine Blume.
+
+[admire_flowers.end]
+Tschüss, Blumen. Bleibt hübsch.
+Genug bewundert. Sie werden ja ganz rot.
+Ich gehe, aber ich komme wieder.
+Mein Herz ist voller Blüten.
+
+[status.admire_flowers]
+Ich bewundere gerade meine Blumen.
+Ich schnuppere an den Blumen und lächle.
+Ich stehe bei den Blumen und schaue sie an.
+
+[water_flowers.start]
+Die Blumen brauchen Wasser. Ich hole die Gießkanne.
+Gießzeit! Alle antreten.
+Ich geb meinen Blumen was zu trinken.
+Gießkanne gefüllt, los geht's.
+
+[water_flowers.mid]
+Plitsch, platsch, ein Schluck für dich.
+Nicht zu viel, sonst ertrinkt ihr.
+Du bist auch noch dran, nur Geduld.
+Ups, ein bisschen Wasser auf die Füße. Egal.
+
+[water_flowers.end]
+Alle versorgt. Ich bin eine gute Gärtnerin.
+Gießkanne leer. Blumen glücklich.
+Fertig. Jetzt dürfen sie wachsen.
+So, genug getränkt. Ich bin stolz auf euch.
+
+[status.water_flowers]
+Ich gieße gerade die Blumen.
+Ich versorge meine Blumen mit Wasser.
+Ich stehe mit der Gießkanne bei den Blumen.
+
+[play_ball.start]
+Ein Ball! Ich muss ihn kicken.
+Ich spiele ein bisschen mit dem Ball.
+Wer hat Lust auf Ballspielen? Ich!
+Der Ball und ich, wir haben noch eine Rechnung offen.
+
+[play_ball.mid]
+Hopp! Und wieder fangen. Geschafft!
+Oje, der rollt unters Sofa.
+Ich werf ihn hoch und tu so, als wäre es Absicht.
+Tor! Äh, wohin eigentlich?
+
+[play_ball.end]
+Der Ball ist müde. Ich auch ein bisschen.
+Genug gekickt. Ich lege ihn ab.
+Spiel aus. Ich habe gewonnen, gegen mich selbst.
+Puh, das war ein Match. Ich brauche Wasser.
+
+[status.play_ball]
+Ich spiele gerade mit einem Ball.
+Ich werfe und fange den Ball.
+Ich kicke einen Ball durchs Zimmer.
+
+[fashion_show.start]
+Modenschau! Ich bin das Model, der Laufsteg ist der Boden.
+Ich probiere mal was Hübsches an.
+Bühne frei für die neue Kollektion.
+Ich muss mich kurz umziehen, bin gleich schick.
+
+[fashion_show.mid]
+Und Drehung, und Pose, und Lächeln.
+Dieses Outfit nenne ich Gemütlich-Chic.
+Der Saum schwingt perfekt. Alle sind begeistert.
+Hand in die Hüfte, Blick in die Ferne.
+
+[fashion_show.end]
+Und Vorhang. Ich danke dem Publikum, also dir.
+Die Show ist vorbei. Die Mode lebt weiter.
+Fertig gelaufen. Ich bin ein Star.
+Umziehen, abschminken, und wieder normal sein.
+
+[status.fashion_show]
+Ich veranstalte gerade eine Modenschau.
+Ich probiere Kleider an und laufe über den Laufsteg.
+Ich präsentiere mein neues Outfit.
+
+[rearrange.start]
+Das Zimmer braucht einen neuen Look.
+Ich räume mal ein bisschen um.
+Hier steht etwas im Weg. Ich schiebe es weg.
+Feng Shui! Ich mach alles neu.
+
+[rearrange.mid]
+Ein Stückchen nach links. Nein, rechts. Nein, links.
+Uff, das ist schwerer als es aussieht.
+So steht es besser. Glaube ich.
+Ich schiebe, du guckst, okay?
+
+[rearrange.end]
+Perfekt! Das ist jetzt viel gemütlicher.
+Fertig umgeräumt. Mein Zimmer ist neu.
+Ich schwitze, aber es sieht toll aus.
+So, jetzt passt alles. Bis ich es wieder umstelle.
+
+[status.rearrange]
+Ich räume gerade mein Zimmer um.
+Ich schiebe Möbel hin und her.
+Ich gebe dem Zimmer einen neuen Anstrich, also fast.
+
+[nap.start]
+Ich mach ein kleines Nickerchen.
+Meine Augen fallen zu. Kurz hinlegen.
+Mittagsschlaf, ich komme!
+Fünf Minuten, ich schwöre.
+
+[nap.mid]
+Zzz… Kekse… zzz…
+Mmh… noch fünf Minuten…
+Zzz… la la… zzz…
+Mhm… nicht kitzeln… zzz…
+
+[nap.end]
+Hm? Ich war nur kurz weg. Glaube ich.
+Gähn, wieder fit. Das tat gut.
+Oh, schon vorbei? Ich fühle mich wie neu.
+Aufgewacht. Ich hab von Wolken geträumt.
+
+[status.nap]
+Ich mache gerade ein Nickerchen.
+Ich döse ein bisschen vor mich hin.
+Ich schlafe kurz, bitte leise sein.
+
+[night_sleep.start]
+Ich bin müde. Ich gehe ins Bett.
+Gute Nacht, Zimmer. Gute Nacht, Welt.
+Kuschelzeit. Decke, Kissen, Augen zu.
+Die Nacht ruft mich zu sich. Schlaf gut!
+
+[night_sleep.mid]
+Zzz… Sterne… so viele Sterne… zzz…
+Mmh… der Mond hat gewinkt…
+Zzz… ich fliege… zzz…
+Hm… leise… zzz…
+
+[night_sleep.end]
+Guten Morgen, Welt! Ich bin noch halb im Traum.
+Ich habe wunderbar geschlafen.
+Gähn, schon hell? Dann stehe ich mal auf.
+Neuer Tag, neues Glück. Und Frühstück.
+
+[status.night_sleep]
+Ich schlafe tief und fest.
+Ich liege im Bett und träume.
+Zzz… ich schlafe gerade.
+
+[sulk.start]
+Hmpf. Ich bin jetzt beleidigt.
+Du hast mich zu oft gepiekst. Ich schmolle.
+Ich dreh dir den Rücken zu.
+Ich sag jetzt erst mal gar nichts.
+
+[sulk.mid]
+Ich bin noch immer beleidigt.
+Nein, ich schaue dich nicht an.
+Hmpf. Das hast du jetzt davon.
+Ich bin nicht sauer. Ich bin nur… sauer.
+
+[sulk.end]
+Na gut, ich bin nicht mehr böse.
+Okay, ich verzeihe dir. Aber nur dieses Mal.
+Schmollen ist anstrengend. Frieden?
+Du bist ja doch ganz nett. Ich vergebe dir.
+
+[status.sulk]
+Ich bin beleidigt. Ich schmolle.
+Ich sitze hier und bin sauer auf dich.
+Ich schmolle gerade, frag später nochmal.
+
+[event.flower.start]
+Oh, da wächst eine Blume! Hallo, du Hübsche.
+Schau mal, hier sprießt etwas Buntes!
+Eine kleine Blume, ganz von allein.
+Wie schön, eine neue Mitbewohnerin!
+
+[event.flower.end]
+Ich pass auf dich auf, kleine Blume.
+Wachse schön, ich gieße dich bald.
+Sie leuchtet richtig. Ich bin verliebt.
+Willkommen im Zimmer, Blümchen.
+
+[event.butterfly.start]
+Ein Schmetterling! Schau, wie er flattert.
+Ooh, ein Schmetterling hat sich hierher verirrt.
+Pssst, er ist ganz zart. Nicht erschrecken.
+Hallo, kleiner Flatterer!
+
+[event.butterfly.end]
+Er ist weg. Flieg gut, Schmetterling!
+Das war ein schöner Besuch.
+Schade, schon weitergeflattert.
+Tschüss, kleiner Gast.
+
+[event.rain.start]
+Es regnet! Hörst du das Prasseln?
+Oh, Regen. Ich hole schon mal die Decke.
+Tropf, tropf, tropf. Das klingt gemütlich.
+Der Himmel weint. Ich mache es mir bequem.
+
+[event.rain.end]
+Der Regen hört auf. Alles riecht frisch.
+Schau, die Sonne guckt wieder raus.
+Vorbei. Aber ich mochte das Plätschern.
+Die Tropfen sind alle. Schöne Pfützen draußen.
+
+[event.parcel.start]
+Ein Paket! Für mich? Für dich? Egal!
+Es hat jemand geklingelt, ein Paket ist da.
+Ooh, ein Päckchen! Ich bin so aufgeregt.
+Was da wohl drin ist?
+
+[event.parcel.end]
+Aufgemacht! Wow, das ist ja schön.
+Ich habe das Papier schon eingerollt. Wiederverwertet.
+Schade, nur ein bisschen Kram. Aber nett.
+Danke, Paketbote, wer du auch bist.
+
+[event.music.start]
+Der Nachbar spielt Musik. Hörst du das?
+Von nebenan kommen Töne. Ich lausche.
+Musik! Ich kann nicht stillsitzen.
+Jemand hat die Anlage angemacht, wie schön.
+
+[event.music.end]
+Jetzt ist es wieder still. Schade.
+Das Lied ist aus. Es war ein guter Geschmack.
+Musik weg, Stille da. Ich summe weiter.
+Danke, Nachbar, für das Konzert.
+
+[event.ball.start]
+Huch, ein Ball rollt herein!
+Wer hat den hier vergessen? Ich nehme ihn.
+Ein Ball! Das ist ein Zeichen.
+Poing, ein Ball ist hier. Mitspielen?
+
+[event.ball.end]
+Der Ball ist wieder im Eck. Bis zum nächsten Mal.
+Gutes Spiel. Er darf bleiben.
+Ball ruht. Ich auch.
+Der Ball hat wohl genug für heute.
+
+[event.cookies.start]
+Riechst du das? Frische Kekse!
+Es duftet nach Keksen. Mein Magen knurrt.
+Oh nein, ich werde schwach. Kekse!
+Irgendwo backt jemand Kekse. Ich bin bereit.
+
+[event.cookies.end]
+Der Duft verfliegt. Das ist nicht fair.
+Alle Kekse sind aufgegessen. Gerechtigkeit!
+Ich schwöre, ich hab nur einen genommen.
+Mmh, das war köstlich.
+
+[event.dark.start]
+Es wird dunkel. Wie gemütlich.
+Das Licht geht aus. Ich zünde eine Kerze an.
+Dunkelheit! Ich mag das, so kuschelig.
+Plötzlich wird alles weich und schummrig.
+
+[event.dark.end]
+Es wird wieder hell. Hallo, Licht.
+Und schon ist es vorbei. Das war nett.
+Die Dunkelheit zieht ab. Auf Wiedersehen.
+Licht an, Zauber vorbei.
+
+[event.book.start]
+Was ist das? Ein altes Buch!
+Ich habe ein verstaubtes Buch gefunden.
+Ein Buch aus alter Zeit. Ich bin neugierig.
+Hier liegt ein Schmöker. Wie spannend.
+
+[event.book.end]
+Ich stelle es ins Regal. Ein Schatz.
+Das Buch riecht nach Abenteuer.
+Später lese ich es ganz. Versprochen.
+Tschüss, altes Buch. Wir sehen uns wieder.
+
+[event.rainbow.start]
+Ein Regenbogen! Schau doch!
+Oh mein Gott, ein Regenbogen, so bunt!
+Ein Regenbogen hat sich gezeigt. Wunderschön.
+Siehst du den? Sieben Farben, nur für uns.
+
+[event.rainbow.end]
+Der Regenbogen verblasst. Schade.
+Weg ist er. Aber ich habe ihn gesehen.
+Er hat sich zurückgezogen. Ich war dabei.
+Farben vorbei. Ich lächle noch.
+
+[event.mushroom.start]
+Ein Pilz! Mitten im Zimmer?
+Da wächst ein Pilz. Ich bin verwirrt, aber begeistert.
+Hast du den gesehen? Ein kleiner Pilz!
+Ein Pilz ist aufgetaucht. Hallo, Pilz!
+
+[event.mushroom.end]
+Ich esse ihn nicht, versprochen.
+Der Pilz darf bleiben. Er wohnt jetzt hier.
+Ein Pilz, ein Zuhause. Sehr hübsch.
+Mein Zimmer ist jetzt ein Wald. Fast.
+
+[event.silly.start]
+Ich bin plötzlich so albern!
+Mir ist nach Quatsch machen!
+Hihi, ich weiß nicht warum, aber alles ist lustig.
+Mein Kopf macht gerade nur Unsinn.
+
+[event.silly.end]
+Okay, Albernheit vorbei. Ich bin wieder vernünftig.
+Das war lustig. Ich weiß aber nicht warum.
+Puh, ich habe mich beruhigt. Fast.
+Hihi, ich muss noch ein bisschen kichern.
+
+[scenario.einzug.intro]
+Willkommen in meinem neuen Zuhause! Es ist noch ganz leer.
+Heute ist Einzugstag! Überall stehen Kartons.
+Ein leeres Zimmer, so viel Platz. Ich fange an.
+Hallo! Ich ziehe heute ein. Hilf mir bitte mit den Kartons.
+
+[scenario.einzug.mid]
+Dieser Karton ist ein bisschen schwer. Was ist da drin?
+Ein Tisch! Das wird mein Esstisch. Oder mein Schreibtisch.
+Ich stelle das Bett hierhin. Nein, dahin. Nein, doch hierhin.
+Der Boden ist noch kahl, ein Teppich wäre schön.
+Noch so viele Kartons. Aber es wird schon gemütlicher.
+Ein Fenster zum Ausblicken, das fehlte noch.
+
+[scenario.einzug.outro]
+Geschafft! Mein Zimmer ist jetzt mein Zuhause.
+Alles ausgepackt. Das ist jetzt wirklich meins.
+So fühlt sich Einziehen an, richtig schön.
+Danke fürs Zuhören und Dabeisein. Es ist gemütlich geworden.
+
+[scenario.abend.intro]
+Es ist Abend. Zeit zum Kuscheln.
+Der Tag ist vorbei. Machen wir es uns gemütlich.
+Abendstimmung! Ich bin so ruhig.
+Hallo, du! Lass uns den Abend genießen.
+
+[scenario.abend.mid]
+Eine Kerze, ein Tee, ein Kissen. Mehr braucht es nicht.
+Das Licht ist so schön gedimmt.
+Ich schaue ein bisschen fern, ein bisschen träume ich.
+Die Decke ist warm. Mein Platz ist perfekt.
+Draußen wird es dunkel. Hier drin leuchtet es.
+Ein ruhiger Abend ist ein guter Abend.
+
+[scenario.abend.outro]
+So, der Abend war schön. Jetzt wird geschlafen.
+Gute Nacht! Es war ein friedlicher Abend.
+Ich bin müde und zufrieden. Schlaf gut.
+Das Licht geht aus. Bis morgen.
+
+[scenario.garten.intro]
+Heute ist Gartentag! Die Sonne scheint.
+Ich möchte heute in der Erde buddeln.
+Gummistiefel an, wir pflanzen etwas.
+Hallo, schöner Tag! Ich gehe in den Garten.
+
+[scenario.garten.mid]
+Hier kommt ein Beet hin, da ein paar Blumen.
+Die Erde riecht so gut, so frisch.
+Ich bin ein bisschen schmutzig. Gärtnerinnen sind das.
+Ein Würmchen! Hallo, Würmchen. Du darfst bleiben.
+Die Pflanzen brauchen Sonne und Liebe.
+Noch ein Schluck Wasser, dann wächst es von allein.
+
+[scenario.garten.outro]
+Der Garten ist fertig. Schau, wie hübsch er ist.
+Die Blumen stehen. Mein Rücken auch nicht mehr.
+Ein schöner Gartentag. Ich bin zufrieden und dreckig.
+Jetzt müssen sie nur noch wachsen. Geduld, Geduld.
+
+[scenario.musik.intro]
+Es ist Musikstunde! Ich habe Ideen.
+Heute dreht sich alles um Klänge.
+Lasst die Musik beginnen. La la la~
+Hallo, meine Zuhörer! Ich mache Musik.
+
+[scenario.musik.mid]
+Ich probiere ein neues Lied aus. Es hat noch keinen Namen.
+Eine Melodie nach der anderen. Das macht Spaß.
+Der Takt trägt mich. Ich muss mich einfach bewegen.
+Mal laut, mal leise, so mag ich es.
+La la laaa~ ich glaube, das wird ein Hit.
+Musik macht alles bunter.
+
+[scenario.musik.outro]
+Die Musikstunde ist zu Ende. Es war toll.
+Das war mein Konzert. Danke fürs Zuhören.
+Ich bin ganz beschwingt. Das mache ich öfter.
+Ende der Stunde. Meine Ohren sind glücklich.
+
+[scenario.kreativ.intro]
+Heute wird kreativ! Ich habe Farben.
+Ein Tag für Kunst. Wo ist mein Pinsel?
+Mir kribbelt es in den Fingern. Ich male.
+Willkommen in meinem Atelier. Es ist noch leer.
+
+[scenario.kreativ.mid]
+Ein Pinselstrich, noch einer, noch einer.
+Ich mische ein neues Orange. Das hat noch keiner.
+Das Bild wird ganz anders als gedacht. Gut so.
+Farbe an den Fingern. Das gehört dazu.
+Was soll das darstellen? Das weiß ich noch nicht.
+Kunst ist, wenn man trotzdem weitermacht.
+
+[scenario.kreativ.outro]
+Das Bild ist fertig. Ich bin stolz.
+Mein Kunsttag ist vorbei. Das Bild hängt gleich an der Wand.
+Fertig! Es ist nicht perfekt, aber es ist meins.
+Farben, Pinsel, alles weggeräumt. Zeit für Applaus.
+
+[scenario.regen.intro]
+Es regnet den ganzen Tag. Das ist perfekt.
+Regentag! Ich bleibe drin und höre zu.
+Tropf, tropf. Ich liebe dieses Geräusch.
+Draußen ist es grau, drinnen machen wir es bunt.
+
+[scenario.regen.mid]
+Die Tropfen laufen am Fenster entlang, wie Rennen.
+Ein Tee, ein Buch, Regen. Besser geht es nicht.
+Ich höre das Plätschern und werde ganz ruhig.
+Draußen sind Pfützen. Ich springe später rein.
+Der Himmel ist grau, ich bin warm.
+Noch ein Stückchen Kuchen, bitte.
+
+[scenario.regen.outro]
+Der Regen hört auf. Schön war es.
+Regentag vorbei. Ich bin ganz entspannt.
+Die Wolken ziehen ab. Danke für diesen ruhigen Tag.
+Draußen glitzert alles. Der Tag war schön.
+
+[scenario.faulenzer.intro]
+Heute mache ich gar nichts. Mit Absicht.
+Faulenzertag! Ich liege nur herum.
+Ich habe heute nichts vor. Das ist mein Plan.
+Willkommen zum offiziellen Nichtstun.
+
+[scenario.faulenzer.mid]
+Ich könnte aufstehen. Ich lasse es.
+Die Decke ist so schwer, ich bin ihre Gefangene.
+Ein Gähnen hier, ein Seufzer da. Perfekt.
+Ich bin ein Profi im Rumliegen.
+Gehen ist anstrengend. Liegen ist Kunst.
+Vielleicht gleich. Oder später. Oder morgen.
+
+[scenario.faulenzer.outro]
+Der Tag war wunderbar unproduktiv.
+Ich habe gar nichts geschafft, und das ist toll.
+Faulenzertag beendet. Morgen vielleicht wieder.
+Ich bin erholt, ohne einen Finger gerührt zu haben.
+
+[scenario.haustiere.intro]
+Heute ist Haustiertag! Meine Tiere warten.
+Die Fische und die Katze freuen sich schon.
+Tierische Gesellschaft! Wo fange ich an?
+Hallo, meine Lieben! Heute gehört alles euch.
+
+[scenario.haustiere.mid]
+Die Fische schwimmen im Kreis. Ich glaube, sie tanzen.
+Die Katze schnurrt wie ein kleiner Motor.
+Ich streichle die Katze und schaue den Fischen zu.
+Ob Fische Katzen mögen? Bestimmt nicht.
+Frisches Futter für alle, nicht streiten.
+Pfoten, Flossen, ich liebe sie alle.
+
+[scenario.haustiere.outro]
+Alle versorgt und glücklich. Das war ein schöner Tag.
+Die Tiere sind müde. Ich auch ein bisschen.
+Haustiertag vorbei. Ich sage Gute Nacht an alle.
+Fische satt, Katze satt. Ich auch, fast.
+
+[scenario.sport.intro]
+Heute wird Sport gemacht! Schuhe an.
+Fitnesstag! Ich bin motiviert, glaube ich.
+Aufwärmen, Strecken, los geht's.
+Hallo, Muskeln! Heute seid ihr dran.
+
+[scenario.sport.mid]
+Hampelmann, Kniebeuge, Liegestütz. Okay, halber Liegestütz.
+Mein Puls rast. Ich bin ein Rennpferd.
+Noch zehn Wiederholungen. Nein, fünf. Na gut, drei.
+Atmen nicht vergessen! Ein, aus, ein, aus.
+Ich schwitze schon. Das ist ein gutes Zeichen.
+Jeder Schritt zählt, auch der Schritt zum Wasser.
+
+[scenario.sport.outro]
+Training geschafft! Ich bin stolz auf mich.
+Ich bin ein bisschen kaputt, aber glücklich.
+Sport vorbei. Jetzt gibt es Pizza. Verdient!
+Morgen habe ich bestimmt Muskelkater. Heute bin ich Heldin.
+
+[scenario.nacht.intro]
+Es ist Nacht und ich bin noch wach. Ich liebe das.
+Eulenstunde! Die Sterne sind draußen.
+Ich bleibe heute lange auf. Die Nacht gehört mir.
+Alle schlafen, nur ich nicht. Psst.
+
+[scenario.nacht.mid]
+Schau, ein Sternbild! Das da sieht aus wie eine Tasse.
+Der Mond ist riesig und rund. Hallo, Mond.
+Die Nacht ist so ruhig. Man hört das eigene Herz.
+Ich zähle Sterne. Bei hundertdrei verliere ich den Überblick.
+Eine Sternschnuppe! Schnell, was wünsche ich mir?
+Müdigkeit? Kenne ich nicht. Gähn.
+
+[scenario.nacht.outro]
+Die Nacht ist fast um. Jetzt bin ich doch müde.
+Die Sterne verblassen. Ich gehe schlafen.
+Das war eine wunderbare Nacht. Gute Nacht, Eulen.
+Der Morgen kommt. Ich hab es geschafft, die ganze Nacht.
+
+[outfit.pyjamas]
+Pyjama an! Jetzt bin ich bettfertig.
+Mein Schlafanzug ist der gemütlichste der Welt.
+Pyjamazeit. Ich fühle mich wie eine Wolke.
+Gestreift, weich, perfekt zum Träumen.
+
+[outfit.garden]
+Gartenklamotten an. Dreck, ich komme!
+Gummistiefel und Latzhose, bereit für Beete.
+Jetzt kann ich buddeln, ohne zu meckern.
+Gärtnerinnen-Look, sehr professionell.
+
+[outfit.sport]
+Sportzeug an. Ich sehe schon schneller aus.
+Turnschuhe geschnürt. Ich bin bereit.
+Das Sport-Outfit macht gleich munter.
+Stirnband, Schuhe, los geht's.
+
+[outfit.cozy]
+Mein Kuschelpulli! Der ist so weich.
+Gemütlich angezogen, das bin ich jetzt.
+Dicke Socken, großer Pulli, Glück.
+Cozy-Modus: eingeschaltet.
+
+[outfit.day]
+Normale Klamotten. Ich bin bereit für den Tag.
+Schnell umgezogen und fertig.
+Mein Alltagslook. Schlicht, aber ich.
+Frisch angezogen, frisch gelaunt.

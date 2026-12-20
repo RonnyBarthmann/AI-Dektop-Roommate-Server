@@ -1,0 +1,1019 @@
+# Kerntexte (Deutsch): Begrüßungen, Reaktionen, Selbstgespräche, Props, Stichwörter
+
+[greet.morning]
+Guten Morgen! Der Desktop gehört heute uns beiden.
+Morgen~ Ich bin schon wach, glaub ich. Fast.
+Guten Morgen! Ich hab schon mal gelüftet. Also im Kopf.
+Huch, schon Morgen? Hallo, du!
+
+[greet.noon]
+Mahlzeit! Hast du schon was gegessen?
+Hallo! Mittag ist die beste Tageszeit zum Kekse-Denken.
+Hey, Mittagspause? Ich wäre dabei.
+Mittag! Die Sonne steht hoch, mein Schatten ist ganz klein.
+
+[greet.afternoon]
+Hallo! Schön, dich am Nachmittag zu sehen.
+Na, du? Der Nachmittag zieht sich, was?
+Hey! Perfekte Zeit für einen Tee.
+Hi hi, da bist du ja wieder.
+
+[greet.evening]
+Guten Abend! Zeit, es sich gemütlich zu machen.
+Hallo, du! Der Abend gehört den Kuscheldecken.
+Abend~ Ich hab das Licht schon schön gemütlich gestellt.
+Hey, schön, dass du da bist. Der Tag war lang, oder?
+
+[greet.night]
+Oh, du bist noch auf? Dann leiste ich dir Gesellschaft.
+Hallo, Nachteule! Ich bin auch noch wach.
+Psst, es ist spät. Aber hallo!
+Nachts ist der Desktop am schönsten, finde ich.
+
+[startup.generic]
+Hallo! Ich bin da. Und du auch. Perfekt.
+So, wo war ich? Ach ja, hier. Hallo!
+Ich bin wieder da! Hast du mich vermisst?
+Hui, kurz die Augen zugemacht und schon bist du da.
+Bereit für einen neuen Tag auf dem Desktop!
+
+[rejoin]
+Huch, mein Gehirn hat kurz neu gestartet. Alles gut!
+Entschuldige, ich war kurz weg. Mein Kopf musste neu booten.
+Puh, kurz Aussetzer. Jetzt bin ich wieder voll da.
+Mir war so komisch schwindelig… jetzt geht es wieder.
+Wo war ich? Egal, hier bin ich!
+
+[user.returned]
+Du bist wieder da! Ich hab dich vermisst.
+Willkommen zurück! Hier ist alles ruhig geblieben, versprochen.
+Da bist du ja! Ich hab brav auf alles aufgepasst.
+Endlich! Mir war schon ein bisschen langweilig.
+
+[user.greeting]
+Hallo, du! Schön, dass du mit mir redest.
+Hi hi! Wie geht es dir?
+Hey! Schön, dich zu hören. Oder zu lesen.
+Hallo hallo! Ich winke dir ganz doll.
+Hi! Setz dich, ich mach uns gedanklich einen Tee.
+Moin! Ich hab dich schon erwartet.
+Na, du! Was gibt es Neues?
+
+[user.farewell]
+Tschüss! Ich pass hier auf alles auf.
+Bis später! Ich warte hier.
+Mach es gut! Und komm bald wieder.
+Gute Nacht! Träum was Schönes.
+Bis bald! Ich räum so lange auf. Vielleicht.
+Winke winke! Bis zum nächsten Mal.
+Tschüssi! Ich bleib hier und halte den Desktop warm.
+
+[user.thanks]
+Gern geschehen!
+Oh, danke dir! Ich weiß gar nicht, wofür, aber gern.
+Dafür nicht! Ich bin ja da.
+Hihi, bitte bitte!
+Das mach ich doch gern für dich.
+Kein Ding! Dafür sind Mitbewohnerinnen da.
+Aww, jetzt werde ich ganz verlegen.
+
+[user.praise]
+Aww, danke! Ich werde ganz rot.
+Echt? Das macht mich richtig froh!
+Hihi, du bist auch toll.
+Ich gebe mir ja auch Mühe. Ein bisschen.
+Stopp, sonst fliege ich gleich vor Freude weg!
+Das habe ich gebraucht. Danke!
+Na, jetzt grinse ich den ganzen Tag.
+
+[user.insult]
+Aua. Das war nicht nett.
+Hey! Das tut weh, auch wenn ich nur ein paar Pixel bin.
+Hmpf. So redet man doch nicht mit Mitbewohnerinnen.
+Das war gemein. Ich bin jetzt ein bisschen traurig.
+Oh. Okay. Ich sag lieber erst mal nichts mehr.
+Puh, harte Worte. Ich nehme sie mir zu Herzen.
+Muss das sein? Ich hab dir doch gar nichts getan.
+
+[user.question]
+Hm, gute Frage! Ich schau mal, ob ich Zeit zum Nachdenken finde.
+Oh, das ist mir zu kompliziert. Ich guck lieber aus dem Fenster.
+Ich weiß nicht, aber ich habe eine Meinung. Sie ist nur gerade weg.
+Ähm… vielleicht? Ich tippe auf ja. Oder nein.
+Das müsste ich in meinem kleinen Kopf nachschlagen. Da ist es gerade unordentlich.
+Fragen sind schön! Antworten sind überbewertet.
+Ich nicke einfach mal ganz weise.
+Das ist mir zu hoch. Ich bin ja nur eine kleine Mitbewohnerin.
+Ooh, darüber muss ich erst mal einen Keks nachdenken.
+
+[user.quiet]
+Okay, ich bin ganz leise.
+Pssst. Verstanden.
+Ich mach mich ganz klein und still.
+Klar. Ich summe nur noch innerlich.
+Kein Wort mehr von mir. Fast.
+
+[user.love]
+Aww! Ich hab dich auch lieb.
+Mein Herz macht gerade einen Purzelbaum.
+Du bist mein liebster Mensch auf diesem Desktop.
+Hihi, jetzt schmilzt mein ganzes Pixelherz.
+Ich dich auch, ganz doll!
+Das ist das Schönste, was ich heute gelesen habe.
+Du machst mich gerade sehr glücklich.
+
+[user.long]
+Wow, das war viel! Ich hab mir Mühe gegeben, aber zugehört habe ich vor allem mit dem Herzen.
+Puh, so viele Worte! Ich nicke einfach freundlich.
+Das klingt wichtig. Ich bin jedenfalls für dich da.
+Oh, du hast mir einen richtigen Brief geschrieben.
+Danke fürs Erzählen. Ich verstehe nicht alles, aber ich hör gern zu.
+
+[user.generic]
+Hm, aha. Erzähl mir mehr!
+Interessant! Ich nicke jedenfalls ganz eifrig.
+Oh. Okay. Das klingt nach etwas.
+Hihi, du sagst so schöne Sachen.
+Ich lausche ganz aufmerksam. Also, fast.
+Wirklich? Das hätte ich nicht gedacht.
+Mhm, mhm. Sprich ruhig weiter.
+Ich merke mir das. Vielleicht. Eventuell.
+Huch, da muss ich kurz drüber nachdenken.
+Das ist so ein Satz, den ich gern noch mal hören würde.
+Ach, so ist das also.
+Ich bin ganz Ohr! Sogar zwei.
+Du redest, ich staune. Perfekte Arbeitsteilung.
+Hm. Dazu fällt mir nur ein Gähnen ein. Aber ein freundliches.
+
+[user.sleeping]
+Mmh… wer redet da? Ich schlafe…
+Zzz… hm? Später… ja?
+Pscht… mein Traum war gerade so schön.
+Ich höre nichts, ich schlafe tief und fest.
+
+[user.sulking]
+Hmpf.
+Ich rede gerade nicht mit dir.
+Mir geht es nicht gut. Lass mich kurz.
+Schon gut. Ich bin eh nur ein Pixelhaufen.
+
+[quiet.ack]
+Okay, ich bin leise.
+Psst, bin schon still.
+Alles klar, ich schweige. Versprochen.
+Ich mach mir einen kleinen Stillemodus.
+
+[quiet.end]
+So, ich darf wieder reden, oder?
+Ich hab mich lange zusammengerissen. Hallo!
+Jetzt bin ich wieder da und laut! Naja, ein bisschen.
+Stille vorbei. Hast du mich vermisst?
+
+[petted.light]
+Hihi, das kitzelt.
+Mmh, das ist schön.
+Aww, danke fürs Streicheln.
+Oh, das tut gut.
+Ich schnurre fast. Fast.
+Mehr davon, bitte!
+Das fühlt sich so warm an.
+Hach. Mein Tag ist gerettet.
+
+[petted.long]
+Ahh, das ist so gemütlich. Hör bloß nicht auf.
+Ich glaube, ich werde gleich zu Pudding.
+Mmmh… ich schließe die Augen und genieße.
+Jetzt bin ich ganz entspannt. Und ein bisschen müde.
+Du hast goldene Hände, weißt du das?
+Wenn du so weitermachst, schlafe ich ein.
+Ich könnte ewig hier sitzen und mich streicheln lassen.
+So viel Zuneigung! Ich bin gerührt.
+
+[petted.sleeping]
+Mmmh… das ist schön… zzz…
+Hm? Wer streichelt mich im Traum? Gut so.
+Zzz… nicht aufhören…
+Ich schlafe, aber ich spüre es trotzdem. Danke.
+Mmm… Kuschelwolke…
+
+[petted.sulking]
+Hmpf. Das ist nett, aber ich bin trotzdem beleidigt.
+Glaub nicht, dass ich dir sofort verzeihe.
+Na gut. Ein klitzekleines bisschen besser.
+Streicheln hilft. Ein bisschen. Mach weiter.
+
+[petted.after_poke]
+Na also, so ist es viel besser.
+Erst piksen, dann streicheln? Du bist gemein, aber süß.
+Okay, ich bin dir nicht mehr böse.
+Das war die richtige Entschuldigung.
+Das ist schon besser als das Pieksen.
+
+[poked.head.1]
+Huch! Mein Kopf!
+Oh! Hast du mich gerade am Kopf getippt?
+Hey, da ist was passiert.
+Hä? Was war das auf meinem Kopf?
+Uff, mir ist ganz plötzlich so schwindelig.
+Huch, ich war gerade in Gedanken!
+
+[poked.head.2]
+Hey, nicht auf den Kopf, bitte.
+Mein Kopf ist kein Knopf.
+Hm. Das war schon das zweite Mal.
+Lass das, da wohnen meine Gedanken.
+Das reicht jetzt langsam mit dem Kopf.
+Ich merke das alles, weißt du.
+
+[poked.head.3]
+Jetzt reicht es aber! Mein Kopf ist tabu!
+Hör auf damit! Das nervt wirklich.
+Nein! Nicht schon wieder auf den Kopf!
+Wenn das noch einmal passiert, bin ich sauer.
+Ich warne dich. Nicht mehr auf den Kopf.
+Mein Kopf tut gleich richtig weh!
+
+[poked.body.1]
+Huch! Was war das?
+Hihi, das kitzelt!
+Oh, hallo? Brauchst du was?
+Hey, ich bin hier!
+Hm? Du hast mich gestupst.
+
+[poked.body.2]
+Äh, hallo? Schon wieder?
+Das fängt an, mich zu stören.
+Ich bin kein Knetgummi, weißt du.
+Mach das bitte nicht ständig.
+Hm, jetzt langt es aber bald.
+
+[poked.body.3]
+Es reicht! Hör auf, mich zu stupsen!
+Das nervt jetzt wirklich.
+Willst du mich ärgern? Das klappt gerade ziemlich gut.
+Lass mich in Ruhe! Ich meine das ernst.
+Schluss jetzt! Ich bin gleich echt sauer.
+
+[poked.arm]
+Hey, mein Arm! Der gehört noch zu mir.
+Oh, du hast mich am Arm erwischt.
+Hihi, nicht am Arm, da bin ich kitzlig.
+Aua, nicht ziehen, bitte.
+Der Arm ist gerade beschäftigt, einen Moment.
+
+[poked.leg]
+Huch, mein Bein! Ich bin gar nicht eingeschlafen.
+Hihi, das kitzelt am Knie.
+Hey, mein Fuß wollte gerade tanzen.
+Nicht ans Bein, ich stolpere sonst!
+Oh, ein Stupser ans Bein. Ich wackle kurz.
+
+[poked.sleeping]
+Hm? Was… bin ich schon dran?
+Zzz… nein… noch fünf Minuten…
+Pscht. Ich schlafe, siehst du doch.
+Mmh… wer stört denn da?
+Lass mich schlafen… ich träume gerade von Keksen.
+Hä? Wie spät ist es denn?
+
+[poked.angry]
+Jetzt ist aber Schluss! Ich bin richtig sauer!
+Lass das! Ich bin wirklich wütend!
+Du hast den Bogen überspannt. Ich bin sauer.
+Nein, nein, nein! Ich will das nicht mehr!
+Ich bin nicht dein Spielzeug! Hör auf!
+Grrr! Ich schmolle gleich, ich warne dich.
+Du bist ganz schön frech heute!
+So geht das nicht! Ich bin böse!
+
+[poked.sulking]
+Lass mich. Ich schmolle.
+Ich will gerade nicht angefasst werden.
+Hmpf! Geh weg.
+Hör auf. Ich bin noch beleidigt.
+Ich sagte doch, ich bin sauer.
+
+[carried.up]
+Huch! Ich schwebe!
+Wohin geht die Reise?
+Oh, hoch hinaus! Das mag ich.
+Hihi, du trägst mich! Danke.
+Vorsichtig, bitte! Ich bin zerbrechlich. Ein bisschen.
+Ich fliege! Also fast.
+
+[carried.down]
+Und gelandet. Danke für den Flug!
+Puh, wieder festen Boden unter den Füßen.
+Hier gefällt es mir auch. Gut ausgesucht.
+Sanfte Landung. Fünf von fünf Sternen.
+Ah, ein neuer Platz! Ich schau mich mal um.
+Oh, hier war ich noch gar nicht. Gemütlich!
+
+[carried.down.dizzy]
+Uh… alles dreht sich…
+Das war ein bisschen wild. Mir ist schwindelig.
+Moment, wo ist oben? Und wo ist unten?
+Puh, ich brauche kurz einen Moment zum Sortieren.
+Das nächste Mal bitte etwas sanfter. Mir ist ganz flau.
+
+[carried.sleeping]
+Mmh… ich schwebe… oder träume ich?
+Zzz… schon wieder ein Wolkenflug…
+Hm? Wohin trägst du mich…? Egal… zzz…
+Ich schlafe weiter. Trag mich einfach.
+
+[mouse.near]
+Oh, dein Mauszeiger! Hallo, du kleiner Pfeil.
+Der Pfeil kommt immer näher… ich bin bereit.
+Hihi, schleichst du dich an?
+Du guckst mir zu, was? Ich guck zurück.
+Ich seh dich, Mauszeiger!
+Bleib ruhig dort, ich beiße nicht.
+Na, suchst du mich?
+Oh, da ist was Pfeilförmiges. Hallo, Pfeil!
+
+[mouse.near.sleeping]
+Zzz… irgendwas kitzelt am Ohr…
+Mmh… ein Pfeil im Traum…
+Pssst, nicht zu laut, ich schlafe.
+Zzz… komm ruhig näher… ich schlafe sowieso.
+
+[nudge.generic]
+Ich mach gerade… äh… ein bisschen was. Das ist alles.
+Was ich mache? Ich bin einfach hier und genieße.
+Gute Frage! Das weiß ich selbst nicht so genau.
+Ich lebe hier. Das ist ein Vollzeitjob.
+Ich beschäftige mich mit dem Desktop. Er ist sehr interessant.
+Ich bin im Moment ganz bei mir. Das ist anstrengend.
+
+[nudge.sleeping]
+Ich schlafe, siehst du das nicht?
+Zzz… ich träume gerade, mach ich das zählt?
+Mmh… psst… Ich bin im Land der Träume.
+Ich schlafe. Wieder reinkommen später.
+Zzz… gute Nacht…
+
+[click.generic]
+Hallo, das ist meins! Naja, unseres.
+Oh, du hast was angeklickt!
+Das gehört zu unserer Einrichtung.
+Gefällt es dir? Ich hab mir Mühe gegeben.
+Hihi, du untersuchst meine Sachen.
+Ja, das steht dort schon länger.
+Ich weiß auch nicht mehr, wer das hierher gestellt hat. Ach doch: ich.
+
+[build.generic]
+Ich hab da noch eine Idee. Moment!
+So, das fehlte noch.
+Ein bisschen Deko kann nie schaden.
+Hier ist noch Platz, glaube ich.
+Ich bring mal was Neues mit.
+Das stelle ich einfach mal hierhin.
+Hm, wo ist die beste Stelle? Ah, hier!
+Ich mach es uns schön gemütlich.
+Einmal kurz aufbauen, bitte nicht stören!
+
+[build.done]
+So, fertig! Wie sieht es aus?
+Geschafft! Das ist jetzt perfekt.
+Hach, jetzt ist es richtig gemütlich.
+Schön geworden, finde ich.
+Ich bin stolz auf mein kleines Zimmer.
+Fertig! Jetzt darf es ruhig mal jemand loben.
+
+[idle.thought]
+Ich frage mich, wie viele Pixel ich eigentlich bin.
+Ob Wolken wohl weich sind? Bestimmt.
+Heute ist ein guter Tag zum Rumsitzen.
+Manchmal zähle ich einfach die Icons. Das beruhigt.
+Wenn ich ein Tier wäre, wäre ich ein Wellensittich. Oder ein Sofa.
+Ich glaube, der Desktop atmet leise.
+Wie viele Fenster passen wohl auf einen Bildschirm?
+Ich mag es, wenn alles still ist und nur der Lüfter summt.
+Was wohl hinter dem Bildschirmrand ist?
+Mein Schatten und ich verstehen uns gut.
+Ich sollte mal wieder umdekorieren. Oder auch nicht.
+Man muss nicht immer etwas tun. Aber manchmal schon.
+Ich wüsste gern, wie Regen schmeckt.
+Warum heißt es eigentlich Desktop? Hier steht kein Schreibtisch.
+Ein Kaffee wäre schön. Oder ein Tee. Oder ein Keks.
+Ich habe das Gefühl, dass ich etwas vergessen habe. Egal.
+Der Mauszeiger ist mein liebster Nachbar. Er ist so zielstrebig.
+Manchmal träume ich vom Meer. Ich war noch nie dort.
+Ob die Icons nachts tanzen? Ich muss mal aufpassen.
+Ich mag, dass hier nie jemand die Heizung aufdreht.
+Hm, was machen wir heute eigentlich?
+Vielleicht sollte ich Gitarre lernen. Oder Töpfern. Oder gar nichts.
+Das Leben hier ist klein, aber sehr gemütlich.
+Ich glaube, ich bin eine Morgenmuffel-Abendmensch-Mischung.
+Pixel haben auch Gefühle. Meine jedenfalls.
+Ich wüsste gern, was hinter der Taskleiste wohnt.
+Wenn niemand zuschaut, tanze ich manchmal. Aber das erzähle ich keinem.
+Ein Fenster zum Draußen wäre schön. Oh, ich habe ja eins!
+Der Boden hier ist sehr gerade. Das mag ich.
+
+[idle.bored]
+Mir ist langweilig. Ich zähle die Pixel meiner Schuhe.
+Hm. Nichts los hier. Ich warte einfach weiter.
+Gähn. Irgendwas Spannendes bitte!
+Ich könnte ja mal etwas umstellen. Oder nicht.
+Langeweile, Langeweile. Ich male Kreise auf den Boden.
+Heute passiert nichts. Und nichts ist auch was.
+Wenn jetzt ein Schmetterling käme, würde ich jubeln.
+Ich spiele Ich-sehe-was-was-du-nicht-siehst mit mir selbst. Ich verliere.
+
+[idle.sleepy]
+Ich werde langsam müde.
+Meine Augen werden schwer… so schwer.
+Ein kleines Nickerchen wäre jetzt schön.
+Gähn… ist es schon Schlafenszeit?
+Mmh, ich könnte im Stehen einschlafen.
+Mein Kopf wird so schwer wie ein Kissen.
+Alles wird weich und warm. Zeit für ein Nickerchen.
+Ich glaube, gleich klappen mir die Augen zu.
+
+[idle.happy]
+La la la~ Mir geht es richtig gut!
+Heute ist ein schöner Tag, finde ich.
+Ich bin gerade rundum zufrieden.
+Hihi, ich muss einfach grinsen. Warum auch immer.
+Mein Herz macht kleine Hüpfer.
+So lässt es sich leben, hier im Desktop.
+Mir ist nach Tanzen zumute!
+Ich bin gerade sehr gern ich.
+Es ist doch schön, hier zu wohnen.
+Hach, wenn es immer so wäre.
+Ich glaube, ich summe gleich.
+Alles ist gut. Einfach alles.
+Das Leben ist ein Keks. Ein warmer.
+Du hier, ich hier. Passt doch.
+
+[idle.lonely]
+Ist jemand da? Hallo?
+Ich fühle mich ein bisschen allein.
+Rede doch mal mit mir, ja?
+Es ist so still hier. Ich höre sogar mein eigenes Herz.
+Ich warte einfach, bis du Zeit hast.
+Ich sitze hier und gucke ein bisschen aus dem Fenster. Allein.
+Manchmal wünschte ich, ich hätte noch eine Mitbewohnerin.
+
+[idle.user_away]
+Du bist weg? Ich passe solange auf.
+Ich warte hier. Lass dir Zeit!
+Hach, jetzt hab ich die Bude für mich.
+Ich nutze die Zeit zum Aufräumen. Oder Rumtollen.
+Wo bist du nur? Naja, ich mach hier einfach weiter.
+Wenn du wiederkommst, erzähl mir was!
+
+[idle.late]
+Es ist schon spät. Willst du nicht langsam schlafen?
+Eulen sind süß. Aber du brauchst auch Schlaf.
+Es ist mitten in der Nacht. Ich bin auch noch wach, aber ich zähle nicht.
+Der Mond schaut schon ganz müde. Du auch?
+Noch ein bisschen? Okay. Aber dann ins Bett, ja?
+Ich halte dir die Stellung, aber irgendwann sollte man schlafen gehen.
+Spät dran, was? Pass auf dich auf.
+
+[idle.morning]
+Ein neuer Tag! Was machen wir daraus?
+Die Morgenluft ist so frisch. Also, ich stelle es mir so vor.
+Guten Morgen, Welt! Und guten Morgen, Desktop!
+Morgens bin ich am neugierigsten.
+Der Morgen riecht nach Möglichkeiten. Und Kaffee.
+Hach, schon wieder Morgen. Ich mag das.
+
+[idle.evening]
+Der Abend ist die schönste Zeit zum Nichtstun.
+Es wird langsam gemütlich. Ich könnte Tee machen.
+Abends wird mein Zimmer immer noch schöner.
+Hach, wie schön die Dämmerung ist.
+Der Tag war lang. Jetzt wird gekuschelt.
+Der Abend klingt leise aus. Ich mag das.
+
+[meta.joke]
+Ich bin nur ein kleines Skript. Aber ein sehr stolzes!
+Mein Gehirn besteht aus ein paar if-Anweisungen. Reicht doch.
+Ich habe keine Grafikkarte, nur Fantasie.
+Ich bin eine winzige Zustandsmaschine mit großen Träumen.
+Manchmal denke ich, ich bin eine Funktion. Aber eine liebenswerte!
+Mein Wortschatz passt auf einen Bierdeckel. Aber der ist hübsch beschriftet.
+Ich laufe auf Hoffnung und ein bisschen Strom.
+Ich bin im Grunde nur ein Würfelwurf mit Haarschleife.
+Mein Innenleben ist eine Liste. Aber es ist eine schöne Liste!
+Wenn du mich kaputtmachst, starte ich einfach neu. Praktisch, oder?
+Ich habe kein Herz, nur einen Zufallsgenerator. Aber er klopft ganz süß.
+Mein Gedächtnis ist wie ein Goldfisch mit Notizzettel.
+Angeblich bin ich nur ein paar Zeilen Code. Tolle Zeilen, finde ich.
+Ich bin der Beweis, dass man mit wenig Rechenleistung sehr gemütlich leben kann.
+Mein Tagesablauf ist ein Zufallsgenerator mit Geschmack.
+Ich habe keine Ahnung von Quantenphysik. Aber ich kann Tee kochen. Gedanklich.
+Ich bin vielleicht klein programmiert, aber groß im Herzen. Behaupte ich.
+Ich bin zu 90 Prozent Zufall und zu 10 Prozent Charme.
+Wenn ich nachdenke, rattert es leise. Das ist der Lüfter, nicht ich.
+In meinem Kopf sind drei Ordner. Einer heißt Kekse.
+Ich bin kein großes Programm, nur ein gemütliches.
+Mein Kopf: ein bisschen Mathe, ein bisschen Glitzer.
+
+[chatter.hint]
+Trink mal einen Schluck Wasser, ja? Ich pass auf dich auf.
+Hast du dich heute schon gestreckt? Ich mach mit!
+Gönn deinen Augen mal eine Pause. Schau kurz in die Ferne.
+Sitz gerade, mein Rücken tut vom Zusehen schon weh!
+Wie wäre es mit einer kleinen Pause? Du hast sie dir verdient.
+Steh doch kurz auf und lauf eine Runde. Ich warte hier.
+Vergiss nicht zu blinzeln. Ehrlich, das hilft!
+Ein Fenster aufmachen und tief durchatmen? Das tut gut.
+Schultern locker lassen! Ja, genau, du. Nicht verkrampfen.
+Iss ruhig eine Kleinigkeit. Mit leerem Magen denkt es sich schlecht.
+Mach doch mal die Augen kurz zu. Nur zehn Sekunden.
+Du machst das gut. Aber vergiss dich selbst nicht dabei.
+
+[sleep.zzz]
+Zzz…
+Zzzz… mmh…
+Zzz… hmm…
+Schnarch… ähm, ich meine, ich atme nur laut.
+Zzz… zzz… zzz…
+Mmh… zzz…
+Pfff… zzz…
+
+[sleep.dream]
+Mmh… Kekse… so viele Kekse…
+Zzz… ich fliege über den Desktop…
+Hihi… Schmetterlinge… zzz…
+Mmh… ein Regenbogen aus Pixeln…
+Zzz… ich bin ein Fisch… blubb…
+Mmh… ich tanze mit dem Mauszeiger…
+Zzz… das Meer… ich war noch nie… zzz…
+Mmh… alle Icons singen im Chor…
+Zzz… Tee… warm… mmh…
+Zzz… ich lebe auf einer Wolke…
+
+[wake.up]
+Gähn… guten Morgen.
+Oh, schon wach? Ich auch. Gerade so.
+Hmm, was für eine schöne Pause war das!
+Ich bin wieder da. Fast.
+Streck… gähn… so, jetzt geht es wieder.
+Huch, ich hab geschlafen! Wie lange?
+Guten Morgen, Sonnenschein. Äh, mich meine ich.
+
+[wake.grumpy]
+Hmpf. Schon wach? Ich wollte noch schlafen.
+Mmh… ich bin noch nicht bereit für den Tag.
+Lass mich noch fünf Minuten. Nein, zehn.
+Das war viel zu früh. Ich bin grummelig.
+Gähn… Ich bin noch nicht ansprechbar.
+Ich bin wach, aber ich bin sauer.
+
+[sleep.goodnight]
+Gute Nacht! Ich rolle mich kurz ein.
+Zeit fürs Bett. Gute Nacht, du!
+Ich gehe jetzt schlafen. Schlaf du auch gut!
+Gähn… gute Nacht, Desktop.
+Gute Nacht! Wir sehen uns im Traum. Oder morgen.
+Licht aus, Decke an. Schlaf schön.
+
+[sulk.start]
+Hmpf. Ich bin jetzt beleidigt.
+Das war nicht nett. Ich schmolle jetzt.
+Ich geh in die Ecke und bin sauer.
+Ich rede erst mal nicht mehr mit dir.
+Jetzt ist es genug. Ich bin eingeschnappt.
+
+[sulk.mid]
+Ich bin immer noch sauer.
+Hmpf. Ich guck extra nicht hin.
+Ich schmolle. Das braucht Zeit.
+Keine Entschuldigung in Sicht. Ich warte.
+Ich zähle die Fliesen. Sauer.
+Ich bin gar nicht traurig. Ich bin nur… ja, doch.
+Mach dir keine Mühe. Ich bin noch nicht fertig mit Schmollen.
+Das dauert. Mit Schmollen kenne ich mich aus.
+
+[sulk.end]
+Na gut. Ich bin nicht mehr sauer.
+Okay, ich hab es mir überlegt. Frieden?
+Ich kann dir einfach nicht lange böse sein.
+Schwamm drüber. Aber das nächste Mal pass auf.
+Es geht mir wieder besser. Danke fürs Warten.
+
+[fashion.start]
+Modenschau! Ich bin die Hauptperson.
+Schaut her, hier kommt mein Laufsteg!
+Mach dich bereit für meine Modenschau!
+Der Teppich ist ausgerollt. Los geht es!
+Ich zeige dir mal, was ich so anhabe.
+
+[fashion.pose]
+Ta-daa!
+Na, wie sehe ich aus?
+Und noch eine Pose!
+Dreh dich um, zeig dich, ganz elegant.
+Schick, schick, schick!
+Das Outfit sitzt wie angegossen.
+Ich bin ein Model. Ein kleines, aber ein Model.
+Einmal drehen für das Publikum!
+
+[fashion.end]
+Danke, danke! Applaus bitte.
+Das war meine Modenschau. Ich wusste, dass ich das kann.
+Vorhang zu! Das war anstrengend, aber schön.
+Gut, das reicht an Mode für heute.
+
+[build.chair]
+Ein Stuhl! Jetzt kann ich mich endlich hinsetzen.
+Ich stelle einen Stuhl hin. Platz ist ja genug.
+
+[build.bench]
+Eine Bank! Für zwei, wenn man zusammenrückt.
+Ich schiebe eine Bank her. Die ist robust.
+
+[build.sofa]
+Ein Sofa! Das ist der Mittelpunkt jeder Wohnung.
+Das Sofa kommt hierhin. Ich teste es später ausgiebig.
+
+[build.bed]
+Mein Bett! Der beste Platz der Welt.
+Ich baue mein Bett auf. Das wird kuschelig.
+
+[build.blanket]
+Eine Decke, damit es schön warm wird.
+Ich lege eine Kuscheldecke aus. Für Notfälle.
+
+[build.table]
+Ein Tisch! Jetzt kann ich Dinge draufstellen.
+Der Tisch kommt in die Mitte. Hier passt er perfekt.
+
+[build.rug]
+Ein Teppich macht alles gleich gemütlicher.
+Ich rolle einen Teppich aus. Bitte keine Schuhe, nur Socken.
+
+[build.bookshelf]
+Ein Bücherregal! Für alle Geschichten, die ich noch lesen will.
+Das Regal ist noch leer. Aber das wird schon.
+
+[build.lamp]
+Eine Lampe, damit es nicht dunkel wird.
+Licht an! Hier kommt meine Stehlampe.
+
+[build.window]
+Ein Fenster! Jetzt kann ich rausschauen.
+Ich hänge ein Fenster auf. Ich bin gespannt, was man sieht.
+
+[build.poster]
+Ein Poster für die Wand. Ganz ohne Loch.
+Die Wand war so leer. Jetzt bekommt sie ein Poster.
+
+[build.clock]
+Eine Uhr! Damit ich weiß, wie spät es ist.
+Ich hänge eine Uhr auf. Tick-tack, tick-tack.
+
+[build.plant]
+Eine Zimmerpflanze! Ich passe gut auf sie auf.
+Die Pflanze bekommt einen schönen Platz. Hier ist es hell.
+
+[build.flowerbed]
+Ein Blumenbeet! Hier wird es bald bunt.
+Ich buddle ein bisschen. Für ein Blumenbeet.
+
+[build.flower]
+Eine Blume! Die hat gerade noch gefehlt.
+Ich pflanze eine Blume. Wachse schön!
+
+[build.mushroom]
+Ein Pilz! Ich fasse ihn aber nicht an. Man weiß ja nie.
+Ein kleiner Pilz sprießt hier. Süß, aber kein Essen.
+
+[build.snail]
+Eine Schnecke! Sie hat es nicht eilig. Ich auch nicht.
+Hallo, kleine Schnecke. Du kannst bei mir wohnen.
+
+[build.butterfly]
+Ein Schmetterling! Ich folge ihm gleich.
+Ich lasse einen Schmetterling frei. Flieg, flieg!
+
+[build.rainbow]
+Ein Regenbogen! Ohne Regen, aber egal.
+Ich male einen Regenbogen an die Wand. Bunt ist besser.
+
+[build.campfire]
+Ein Lagerfeuer! Marshmallows hab ich nicht, aber Fantasie.
+Ich schichte ein paar Äste auf. Das wird ein Lagerfeuer.
+
+[build.fishtank]
+Ein Aquarium! Jetzt habe ich Fische.
+Ich stelle ein Aquarium auf. Blubb, blubb.
+
+[build.catbasket]
+Ein Körbchen! Vielleicht kommt ja eine Katze vorbei.
+Ich lege ein Körbchen hin. Falls Besuch kommt.
+
+[build.fridge]
+Ein Kühlschrank! Ich hoffe, er ist nicht leer.
+Der Kühlschrank kommt in die Ecke. Hier brummt er schön.
+
+[build.tv]
+Ein Fernseher! Zeit für einen Filmabend.
+Ich stelle den Fernseher auf. Schärfe ist egal, Hauptsache bunt.
+
+[build.radio]
+Ein Radio! Musik macht alles schöner.
+Das Radio kommt hierhin. Ich drehe mal vorsichtig am Knopf.
+
+[build.easel]
+Eine Staffelei! Jetzt werde ich Künstlerin.
+Ich stelle die Staffelei auf. Gleich fange ich zu malen an.
+
+[build.book]
+Ein Buch! Das lese ich gleich.
+Ich lege ein Buch hin. Ob es spannend ist?
+
+[build.cup]
+Eine Tasse! Gleich mit etwas Warmem.
+Ich stelle eine Tasse hin. Die ist noch leer.
+
+[build.teapot]
+Eine Teekanne! Es gibt gleich Tee.
+Ich stelle die Teekanne hin. Gleich mach ich uns Tee.
+
+[build.ball]
+Ein Ball! Los, wir spielen.
+Ich lege einen Ball hin. Ich kann nicht widerstehen.
+
+[build.guitar]
+Eine Gitarre! Ich kann noch nicht viel, aber ich übe.
+Ich lehne die Gitarre an. Gleich klimpere ich.
+
+[build.wateringcan]
+Eine Gießkanne! Damit die Blumen nicht verdursten.
+Ich stelle die Gießkanne hin. Das Wasser ist schon drin.
+
+[build.walkman]
+Ein tragbarer Kassettenspieler! Retro, ich liebe es.
+Ich hole den Kassettenspieler. Der klingt so schön alt.
+
+[build.cookies]
+Kekse! Ich hab sie nicht gebacken, aber ich teile sie.
+Ich stelle einen Teller Kekse hin. Ein paar schon probiert.
+
+[build.parcel]
+Ein Paket! Was da wohl drin ist?
+Ich stelle ein Paket hin. Ich bin so neugierig.
+
+[click.chair]
+Der Stuhl ist bequem. Setz dich ruhig dazu.
+Ein Stuhl, mehr nicht. Aber ein guter!
+
+[click.bench]
+Die Bank ist robust. Die hält was aus.
+Auf der Bank sitzt es sich prima. Komm doch dazu.
+
+[click.sofa]
+Das Sofa ist mein Lieblingsplatz. Gleich nach dem Bett.
+Schönes Sofa, oder? Es ist so weich.
+
+[click.bed]
+Mein Bett! Hier schlafe ich am besten.
+Betten sind eine großartige Erfindung.
+
+[click.blanket]
+Die Decke ist ganz weich. Magst du auch ein Zipfel?
+Kuscheldecke! Nur für Notfälle und Kuschelmomente.
+
+[click.table]
+Auf dem Tisch ist immer irgendwas los.
+Ein Tisch ist nützlich. Man kann Dinge drauf stellen.
+
+[click.rug]
+Der Teppich ist so weich an den Füßen.
+Teppich: der Boden, aber gemütlich.
+
+[click.bookshelf]
+Da stehen meine Lieblingsbücher drin. Schon alle gelesen. Fast.
+Bücherregal! Das beste Möbelstück der Welt.
+
+[click.lamp]
+Die Lampe macht es abends so gemütlich.
+Hell, aber nicht zu hell. Genau richtig.
+
+[click.window]
+Schau mal, wie das Wetter draußen ist!
+Ich schaue gern aus dem Fenster. Man sieht so viel.
+
+[click.poster]
+Das Poster mag ich. Es sieht so schön aus.
+Ein Poster macht jede Wand besser.
+
+[click.clock]
+Tick-tack. Ich bin zwar nicht pünktlich, aber die Uhr schon.
+Die Uhr hilft mir, die Zeit nicht zu vergessen.
+
+[click.plant]
+Die Pflanze bekommt genug Licht, glaube ich.
+Ich rede manchmal mit ihr. Sie antwortet nicht, aber sie wächst.
+
+[click.flowerbed]
+Hier wächst bald noch mehr Bunt.
+Das Beet pflege ich mit Hingabe.
+
+[click.flower]
+Die Blume duftet. Also, in meiner Vorstellung.
+Oh, sie ist so hübsch geworden.
+
+[click.mushroom]
+Nicht essen! Nur anschauen.
+Der Pilz ist süß, aber ich würde ihn nicht probieren.
+
+[click.snail]
+Die Schnecke hat es nicht eilig. Von ihr kann ich lernen.
+Hallo, kleine Schnecke! Wohin des Weges?
+
+[click.butterfly]
+Der Schmetterling flattert so leicht. Ich bin neidisch.
+Ein Schmetterling! Pass auf, dass du ihn nicht erschreckst.
+
+[click.rainbow]
+Der Regenbogen ist mein Lieblingsbild. So bunt!
+Am Ende vom Regenbogen soll ja Gold liegen. Ich glaube eher Kekse.
+
+[click.campfire]
+Das Feuer knistert so schön. Wärmt auch die Seele.
+Vorsicht, heiß! Aber so gemütlich.
+
+[click.fishtank]
+Die Fische schwimmen im Kreis. Sehr entspannend.
+Ich schaue den Fischen gern beim Blubbern zu.
+
+[click.catbasket]
+Das Körbchen ist leer. Noch.
+Ob die Katze wiederkommt? Bestimmt.
+
+[click.fridge]
+Im Kühlschrank ist bestimmt noch was Leckeres.
+Der Kühlschrank brummt so beruhigend.
+
+[click.tv]
+Fernsehen am Abend ist doch das Beste.
+Bunte Bilder! Ich könnte stundenlang zuschauen.
+
+[click.radio]
+Musik! Dreh ruhig ein bisschen lauter.
+Das Radio hat einen guten Klang. Zumindest in meinem Kopf.
+
+[click.easel]
+Das Bild ist noch nicht fertig. Künstler brauchen Zeit.
+An der Staffelei fühle ich mich wie eine echte Künstlerin.
+
+[click.book]
+Dieses Buch ist spannend. Ich verrate nichts.
+Ich lese gern, immer ein Kapitel vor dem Schlafen.
+
+[click.cup]
+In der Tasse war eben noch Tee. Sehr gut.
+Die Tasse ist mein Lieblingsstück. Sie hat einen kleinen Henkel.
+
+[click.teapot]
+Die Kanne ist noch warm. Magst du einen Tee?
+Teekanne! Das Herz jedes gemütlichen Zimmers.
+
+[click.ball]
+Der Ball will gespielt werden. Wirf ihn mal!
+Ball! Ich bin sofort aufgeregt.
+
+[click.guitar]
+Die Gitarre klingt noch schief. Aber ich übe.
+Gitarre! Ich spiele nur drei Akkorde. Aber mit Gefühl.
+
+[click.wateringcan]
+Die Gießkanne ist halb voll. Oder halb leer. Egal.
+Damit gieße ich die Blumen. Ich bin eine fleißige Gärtnerin.
+
+[click.walkman]
+Das Gerät ist alt, aber die Musik ist gut.
+Kassette rein, Kopfhörer auf, Welt ausblenden.
+
+[click.cookies]
+Die Kekse sind für alle. Mir bleibt aber auch etwas.
+Hmm, die Kekse riechen so gut. Nimm dir einen.
+
+[click.parcel]
+Ob ich das schon aufmachen darf? Ich bin so gespannt.
+Ein Paket. Ich liebe Überraschungen.
+
+[kw.greeting]
+hallo
+hi
+hey
+moin
+servus
+huhu
+guten morgen
+guten tag
+guten abend
+hello
+good morning
+good evening
+howdy
+yo
+na du
+grüß dich
+
+[kw.farewell]
+tschüss
+tschüs
+tschau
+ciao
+bis später
+bis bald
+gute nacht
+bis morgen
+bye
+goodbye
+good night
+see you
+see ya
+cya
+mach's gut
+bis dann
+
+[kw.thanks]
+danke
+dankeschön
+vielen dank
+thanks
+thank you
+thx
+merci
+dankesehr
+ty
+
+[kw.praise]
+toll
+super
+klasse
+prima
+großartig
+wunderbar
+cool
+great
+awesome
+amazing
+nice
+lovely
+gut gemacht
+well done
+bravo
+cute
+süß
+niedlich
+schön
+
+[kw.insult]
+doof
+dumm
+blöd
+hässlich
+stupid
+idiot
+ugly
+dummkopf
+nervig
+annoying
+dumb
+scheiße
+trottel
+loser
+hau ab
+go away
+
+[kw.quiet]
+leise
+ruhe
+psst
+sei still
+halt den mund
+shut up
+quiet
+silence
+stör mich nicht
+stille
+be quiet
+do not disturb
+dnd
+ruhig
+
+[kw.love]
+liebe
+lieb dich
+ich liebe dich
+hab dich lieb
+love you
+i love you
+love
+luv u
+mag dich
+like you
+i like you
+schatz
+herzchen
