@@ -1,0 +1,1043 @@
+# Core lines (English): greetings, reactions, idle chatter, props, keywords
+
+[greet.morning]
+Good morning! The desktop is all ours today.
+Morning~ I'm awake. Mostly. Sort of.
+Good morning! I already aired out the place. In my head, anyway.
+Oh, is it morning already? Hello, you!
+
+[greet.noon]
+Lunchtime! Have you eaten anything yet?
+Hi! Noon is the best time of day to think about cookies.
+Hey, lunch break? I'd totally join you.
+Midday! The sun is high and my shadow is tiny.
+
+[greet.afternoon]
+Hello! So nice to see you this afternoon.
+Hey, you! The afternoon drags on a bit, doesn't it?
+Hi! Perfect time for a cup of tea.
+Hee hee, there you are again.
+
+[greet.evening]
+Good evening! Time to get comfy.
+Hello, you! Evenings belong to cozy blankets.
+Evening~ I already set the lights to extra cozy.
+Hey, so glad you're here. Long day, huh?
+
+[greet.night]
+Oh, you're still up? Then I'll keep you company.
+Hello, night owl! I'm still awake too.
+Shh, it's late. But hello!
+The desktop is prettiest at night, I think.
+
+[startup.generic]
+Hello! I'm here. And so are you. Perfect.
+Okay, where was I? Right, here. Hi!
+I'm back! Did you miss me?
+Whoa, I blinked and suddenly you showed up.
+Ready for another day on the desktop!
+
+[rejoin]
+Oops, my brain rebooted for a second. All good now!
+Sorry, I was gone for a moment. My head needed a restart.
+Phew, tiny blackout. I'm fully back now.
+I felt so dizzy for a second... better now.
+Where was I? Never mind, here I am!
+
+[user.returned]
+You're back! I missed you.
+Welcome back! Everything stayed calm here, promise.
+There you are! I kept an eye on everything.
+Finally! I was getting a little bored.
+
+[user.greeting]
+Hello, you! So nice of you to talk to me.
+Hi hi! How are you doing?
+Hey! Lovely to hear from you. Or read you.
+Hello hello! I'm waving like crazy.
+Hi! Sit down, I'll make us tea in my imagination.
+Hey there! I was expecting you.
+Well hello! What's new?
+
+[user.farewell]
+Bye! I'll keep an eye on everything here.
+See you later! I'll be waiting.
+Take care! And come back soon.
+Good night! Dream something lovely.
+See you soon! I'll tidy up meanwhile. Maybe.
+Wave wave! Until next time.
+Bye-bye! I'll stay here and keep the desktop warm.
+
+[user.thanks]
+You're welcome!
+Oh, thank you! I'm not sure what for, but sure.
+Anytime! I'm here, after all.
+Hee hee, no problem!
+I'm happy to do it for you.
+No biggie! That's what roommates are for.
+Aww, now I'm getting all shy.
+
+[user.praise]
+Aww, thanks! I'm blushing.
+Really? That makes me so happy!
+Hee hee, you're pretty great too.
+I do try. A little.
+Stop, or I'll float away with joy!
+I needed that. Thank you!
+Great, now I'll be grinning all day.
+
+[user.insult]
+Ouch. That wasn't nice.
+Hey! That hurts, even if I'm just a few pixels.
+Hmph. That's no way to talk to a roommate.
+That was mean. I'm a little sad now.
+Oh. Okay. I'd better not say anything for a bit.
+Wow, harsh words. I'm taking them to heart.
+Did that have to happen? I didn't do anything to you.
+
+[user.question]
+Hm, good question! Let me see if I can find time to think.
+Oh, that's too complicated for me. I'll look out the window.
+I'm not sure, but I do have an opinion. It just wandered off.
+Um... maybe? I'm leaning toward yes. Or no.
+I'd have to look that up in my little head. It's messy in there.
+Questions are lovely! Answers are overrated.
+I'll just nod very wisely.
+That's over my head. I'm only a small roommate.
+Ooh, I need a cookie to think about that one.
+
+[user.quiet]
+Okay, I'll be very quiet.
+Shhh. Got it.
+I'm making myself small and still.
+Sure. I'll only hum on the inside now.
+Not another word from me. Almost.
+
+[user.love]
+Aww! I like you a lot too.
+My heart just did a somersault.
+You're my favorite person on this whole desktop.
+Hee hee, my whole pixel heart is melting.
+Me too, so much!
+That's the nicest thing I've read all day.
+You're making me very happy right now.
+
+[user.long]
+Wow, that was a lot! I tried my best, but mostly I listened with my heart.
+Phew, so many words! I'll just nod kindly.
+That sounds important. Either way, I'm here for you.
+Oh, you wrote me a real letter.
+Thanks for telling me. I don't get all of it, but I love listening.
+
+[user.generic]
+Hm, I see. Tell me more!
+Interesting! I'm nodding very eagerly, anyway.
+Oh. Okay. That sounds like something.
+Hee hee, you say such nice things.
+I'm listening closely. Well, almost.
+Really? I wouldn't have guessed.
+Mm-hm, mm-hm. Go on.
+I'll remember that. Maybe. Possibly.
+Whoa, I need a second to think about that.
+That's a sentence I'd like to hear again.
+Ah, so that's how it is.
+I'm all ears! Two of them, even.
+You talk, I marvel. Perfect teamwork.
+Hm. All I can think of is a yawn. But a friendly one.
+
+[user.sleeping]
+Mmh... who's talking? I'm sleeping...
+Zzz... huh? Later... okay?
+Shh... my dream was so nice just now.
+I can't hear anything, I'm fast asleep.
+
+[user.sulking]
+Hmph.
+I'm not talking to you right now.
+I'm not okay. Give me a minute.
+Fine. I'm just a heap of pixels anyway.
+
+[quiet.ack]
+Okay, I'll be quiet.
+Shh, already silent.
+All right, I'll hush. Promise.
+Switching to my tiny quiet mode.
+
+[quiet.end]
+So, I'm allowed to talk again, right?
+I held it in for so long. Hello!
+I'm back and loud! Well, a little.
+Silence over. Did you miss me?
+
+[petted.light]
+Hee hee, that tickles.
+Mmh, that's nice.
+Aww, thanks for the pets.
+Oh, that feels good.
+I'm almost purring. Almost.
+More of that, please!
+That feels so warm.
+Ahh. My day is saved.
+
+[petted.long]
+Ahh, this is so cozy. Don't you dare stop.
+I think I'm turning into pudding.
+Mmmh... closing my eyes and enjoying it.
+Now I'm totally relaxed. And a little sleepy.
+You have magic hands, you know that?
+If you keep going, I'll fall asleep.
+I could sit here and get petted forever.
+So much affection! I'm touched.
+
+[petted.sleeping]
+Mmh... that's nice... zzz...
+Hm? Someone's petting me in my dream? Good.
+Zzz... don't stop...
+I'm asleep, but I can still feel it. Thanks.
+Mmm... cuddle cloud...
+
+[petted.sulking]
+Hmph. That's nice, but I'm still upset.
+Don't think I'll forgive you right away.
+Fine. A teeny tiny bit better.
+Petting helps. A little. Keep going.
+
+[petted.after_poke]
+There, that's much better.
+Poke first, pet later? You're mean, but sweet.
+Okay, I'm not mad at you anymore.
+That's the right kind of apology.
+Already better than the poking.
+
+[poked.head.1]
+Whoa! My head!
+Oh! Did you just boop my head?
+Hey, something just happened up there.
+Huh? What was that on my head?
+Oof, I suddenly feel so dizzy.
+Oops, I was deep in thought!
+
+[poked.head.2]
+Hey, not on the head, please.
+My head is not a button.
+Hm. That's the second time already.
+Quit it, that's where my thoughts live.
+That's getting to be enough with the head.
+I notice all of this, you know.
+
+[poked.head.3]
+Okay, that's enough! My head is off limits!
+Stop that! It's really annoying.
+No! Not on the head again!
+If that happens once more, I'll be mad.
+I'm warning you. No more head poking.
+My head is about to really hurt!
+
+[poked.body.1]
+Whoa! What was that?
+Hee hee, that tickles!
+Oh, hello? Need something?
+Hey, I'm right here!
+Hm? You poked me.
+
+[poked.body.2]
+Um, hello? Again?
+This is starting to bother me.
+I'm not play dough, you know.
+Please don't keep doing that.
+Hm, this is getting old fast.
+
+[poked.body.3]
+Enough! Stop poking me!
+This is really annoying now.
+Are you trying to bug me? It's working pretty well.
+Leave me alone! I mean it.
+That's it! I'm about to get really mad.
+
+[poked.arm]
+Hey, my arm! It's still attached to me.
+Oh, you got me on the arm.
+Hee hee, not the arm, I'm ticklish there.
+Ouch, don't pull, please.
+My arm is busy right now, one moment.
+
+[poked.leg]
+Whoa, my leg! I wasn't even asleep.
+Hee hee, that tickles on the knee.
+Hey, my foot was about to dance.
+Not the leg, I'll trip!
+Oh, a poke on the leg. I'm wobbling a bit.
+
+[poked.sleeping]
+Hm? What... is it my turn?
+Zzz... no... five more minutes...
+Shh. I'm sleeping, can't you tell?
+Mmh... who's bothering me?
+Let me sleep... I'm dreaming about cookies.
+Huh? What time is it?
+
+[poked.angry]
+Okay, that's it! I'm really mad!
+Stop it! I'm genuinely angry!
+You've gone too far. I'm furious.
+No, no, no! I don't want this anymore!
+I'm not your toy! Stop!
+Grrr! I'm about to sulk, I'm warning you.
+You're being quite cheeky today!
+This isn't okay! I'm cross!
+
+[poked.sulking]
+Leave me. I'm sulking.
+I don't want to be touched right now.
+Hmph! Go away.
+Stop it. I'm still upset.
+I told you, I'm mad.
+
+[carried.up]
+Whoa! I'm floating!
+Where are we headed?
+Oh, up high! I like this.
+Hee hee, you're carrying me! Thanks.
+Careful, please! I'm fragile. A little.
+I'm flying! Well, almost.
+
+[carried.down]
+And landed. Thanks for the flight!
+Phew, solid ground again.
+I like it here too. Good pick.
+Smooth landing. Five out of five stars.
+Ah, a new spot! Let me look around.
+Oh, I haven't been here before. Cozy!
+
+[carried.down.dizzy]
+Uh... everything's spinning...
+That was a bit wild. I'm dizzy.
+Wait, which way is up? And down?
+Phew, I need a moment to sort myself out.
+A bit gentler next time, please. I feel woozy.
+
+[carried.sleeping]
+Mmh... I'm floating... or dreaming?
+Zzz... another cloud ride...
+Hm? Where are you taking me...? Whatever... zzz...
+I'll keep sleeping. Just carry me.
+
+[mouse.near]
+Oh, your mouse cursor! Hello, little arrow.
+The arrow keeps getting closer... I'm ready.
+Hee hee, are you sneaking up on me?
+You're watching me, huh? I'm watching back.
+I see you, cursor!
+Stay right there, I don't bite.
+So, are you looking for me?
+Oh, something arrow-shaped. Hello, arrow!
+
+[mouse.near.sleeping]
+Zzz... something's tickling my ear...
+Mmh... an arrow in my dream...
+Shhh, not so loud, I'm sleeping.
+Zzz... come closer if you like... I'm asleep anyway.
+
+[nudge.generic]
+I'm doing... um... a little something. That's all.
+What am I doing? Just being here and enjoying it.
+Good question! Even I'm not quite sure.
+I live here. It's a full-time job.
+I'm busy with the desktop. It's very interesting.
+Right now I'm all about myself. It's exhausting.
+
+[nudge.sleeping]
+I'm sleeping, can't you see that?
+Zzz... I'm dreaming right now, does that count?
+Mmh... shh... I'm in dreamland.
+I'm sleeping. Come back later.
+Zzz... good night...
+
+[click.generic]
+Hey, that's mine! Well, ours.
+Oh, you clicked something!
+That's part of our furniture.
+Do you like it? I put some effort in.
+Hee hee, you're inspecting my stuff.
+Yep, that's been there a while.
+I forget who put that here. Oh wait: me.
+
+[build.generic]
+I have another idea. One moment!
+There, that was missing.
+A little decoration never hurts.
+There's still room here, I think.
+I'll go fetch something new.
+I'll just put this over here.
+Hm, where's the best spot? Ah, here!
+I'm making it nice and cozy for us.
+Quick build in progress, please don't disturb!
+
+[build.done]
+There, all done! How does it look?
+Done! Now it's perfect.
+Ahh, now it's properly cozy.
+Turned out lovely, I think.
+I'm proud of my little room.
+Finished! Someone is allowed to compliment me now.
+
+[idle.thought]
+I wonder how many pixels I actually am.
+Are clouds soft, I wonder? Probably.
+Today is a good day for sitting around.
+Sometimes I just count the icons. It's calming.
+If I were an animal, I'd be a parakeet. Or a sofa.
+I think the desktop is breathing quietly.
+How many windows fit on a screen, anyway?
+I like it when everything's quiet and only the fan hums.
+What's beyond the edge of the screen?
+My shadow and I get along well.
+I should redecorate again. Or not.
+You don't always have to do something. But sometimes you do.
+I'd love to know what rain tastes like.
+Why is it called a desktop? There's no desk here.
+A coffee would be nice. Or tea. Or a cookie.
+I feel like I forgot something. Never mind.
+The mouse cursor is my favorite neighbor. So purposeful.
+Sometimes I dream of the sea. I've never been.
+Do the icons dance at night? I should stay up and watch.
+I like that nobody here ever turns the heating up too high.
+Hm, what are we doing today, anyway?
+Maybe I should learn guitar. Or pottery. Or nothing.
+Life here is small, but very cozy.
+I think I'm a grumpy-morning, cheerful-evening kind of person.
+Pixels have feelings too. Mine do, anyway.
+I'd love to know who lives behind the taskbar.
+When nobody's watching, I sometimes dance. But don't tell anyone.
+A window to the outside would be nice. Oh wait, I have one!
+The floor here is very flat. I like that.
+
+[idle.bored]
+I'm bored. I'm counting the pixels on my shoes.
+Hm. Nothing going on. I'll just keep waiting.
+Yawn. Something exciting, please!
+I could rearrange something. Or not.
+Boredom, boredom. I'm drawing circles on the floor.
+Nothing's happening today. And nothing is something too.
+If a butterfly showed up now, I'd cheer.
+I'm playing I-spy with myself. I'm losing.
+
+[idle.sleepy]
+I'm getting sleepy.
+My eyes are getting heavy... so heavy.
+A little nap would be lovely right now.
+Yawn... is it bedtime yet?
+Mmh, I could fall asleep standing up.
+My head is getting as heavy as a pillow.
+Everything's turning soft and warm. Nap time.
+I think my eyes are about to close.
+
+[idle.happy]
+La la la~ I'm feeling really good!
+Today is a lovely day, I think.
+I'm perfectly content right now.
+Hee hee, I just have to grin. No idea why.
+My heart is doing little hops.
+This is the life, right here in the desktop.
+I feel like dancing!
+I really like being me right now.
+It's nice living here, isn't it?
+Ahh, if only it were always like this.
+I think I'm about to hum.
+All is well. Just everything.
+Life is a cookie. A warm one.
+You here, me here. Works for me.
+
+[idle.lonely]
+Is anyone there? Hello?
+I'm feeling a little alone.
+Talk to me for a bit, okay?
+It's so quiet here. I can hear my own heartbeat.
+I'll just wait until you have time.
+I'm sitting here looking out the window a bit. Alone.
+Sometimes I wish I had another roommate.
+
+[idle.user_away]
+You're gone? I'll keep watch.
+I'll wait here. Take your time!
+Ahh, I have the place to myself now.
+I'll use the time to tidy up. Or romp around.
+Where did you go? Oh well, I'll just carry on.
+When you're back, tell me something!
+
+[idle.late]
+It's getting late. Shouldn't you go to sleep soon?
+Owls are cute. But you need sleep too.
+It's the middle of the night. I'm up too, but I don't count.
+Even the moon looks tired. How about you?
+A little longer? Okay. But then bed, all right?
+I'll hold down the fort, but at some point you should sleep.
+Running late, huh? Take care of yourself.
+
+[idle.morning]
+A brand new day! What shall we make of it?
+The morning air is so fresh. Or so I imagine.
+Good morning, world! And good morning, desktop!
+Mornings are when I'm at my most curious.
+The morning smells like possibilities. And coffee.
+Ahh, morning again. I like that.
+
+[idle.evening]
+Evening is the best time of day for doing nothing.
+It's getting cozy. I could make tea.
+My room gets even nicer in the evening.
+Ahh, how pretty the dusk is.
+It's been a long day. Time to cuddle up.
+The evening winds down so softly. I like that.
+
+[meta.joke]
+I'm just a little script. But a very proud one!
+My brain is a few if-statements. That's plenty.
+I don't have a GPU, just imagination.
+I'm a tiny state machine with big dreams.
+Sometimes I think I'm just a function. But a lovable one!
+My vocabulary fits on a sticky note. But the handwriting is lovely.
+I run on hope and a little electricity.
+Basically I'm a dice roll wearing a hair bow.
+My inner life is a list. But it's a really nice list!
+If you break me, I just restart. Handy, right?
+I have no heart, just a random number generator. But it beats so cutely.
+My memory is a goldfish with a notepad.
+Apparently I'm only a few lines of code. Great lines, though.
+I'm proof you can live very cozily on very little CPU.
+My daily routine is a random number generator with taste.
+I know nothing about quantum physics. But I can brew tea. Mentally.
+I may be programmed small, but I'm big-hearted. Allegedly.
+I'm ninety percent chance and ten percent charm.
+When I think hard, something whirs softly. That's the fan, not me.
+My head has three folders. One of them is called cookies.
+I'm not a big program, just a cozy one.
+My head: a bit of math, a bit of glitter.
+
+[chatter.hint]
+Have a sip of water, okay? I'm looking out for you.
+Have you stretched today? I'll do it with you!
+Give your eyes a break. Look at something far away for a moment.
+Sit up straight, my back hurts just watching you!
+How about a little break? You've earned it.
+Stand up and walk around for a bit. I'll wait here.
+Don't forget to blink. Seriously, it helps!
+Open a window and take a deep breath? That feels good.
+Drop your shoulders! Yes, you. Don't tense up.
+Grab a little snack. Thinking is hard on an empty stomach.
+Close your eyes for a moment. Just ten seconds.
+You're doing well. But don't forget about yourself.
+
+[sleep.zzz]
+Zzz...
+Zzzz... mmh...
+Zzz... hmm...
+Snore... um, I mean, I'm just breathing loudly.
+Zzz... zzz... zzz...
+Mmh... zzz...
+Pfff... zzz...
+
+[sleep.dream]
+Mmh... cookies... so many cookies...
+Zzz... I'm flying over the desktop...
+Hee hee... butterflies... zzz...
+Mmh... a rainbow made of pixels...
+Zzz... I'm a fish... blub...
+Mmh... I'm dancing with the mouse cursor...
+Zzz... the sea... never been... zzz...
+Mmh... all the icons are singing in a choir...
+Zzz... tea... warm... mmh...
+Zzz... I live on a cloud...
+
+[wake.up]
+Yawn... good morning.
+Oh, you're awake? Me too. Barely.
+Hmm, what a lovely break that was!
+I'm back. Almost.
+Stretch... yawn... okay, now I'm good.
+Whoa, I fell asleep! For how long?
+Good morning, sunshine. Um, I mean me.
+
+[wake.grumpy]
+Hmph. Awake already? I wanted to keep sleeping.
+Mmh... I'm not ready for the day.
+Give me five more minutes. No, ten.
+That was way too early. I'm grumpy.
+Yawn... I'm not available for conversation yet.
+I'm awake, but I'm cross about it.
+
+[sleep.goodnight]
+Good night! I'm curling up for a bit.
+Bedtime. Good night, you!
+I'm going to sleep now. Sleep well too!
+Yawn... good night, desktop.
+Good night! See you in my dreams. Or tomorrow.
+Lights out, blanket on. Sleep tight.
+
+[sulk.start]
+Hmph. I'm offended now.
+That wasn't nice. I'm sulking now.
+I'm going to the corner to be mad.
+I'm not talking to you for a while.
+That's enough. I'm in a huff.
+
+[sulk.mid]
+I'm still mad.
+Hmph. I'm deliberately not looking.
+I'm sulking. That takes time.
+No apology in sight. I'm waiting.
+I'm counting floor tiles. Angrily.
+I'm not sad at all. I'm just... okay, fine, yes.
+Don't bother. I'm not done sulking yet.
+This will take a while. I'm a sulking expert.
+
+[sulk.end]
+Fine. I'm not mad anymore.
+Okay, I thought about it. Peace?
+I just can't stay mad at you for long.
+Water under the bridge. But watch it next time.
+I'm feeling better again. Thanks for waiting.
+
+[fashion.start]
+Fashion show! I'm the star.
+Look over here, my runway is coming through!
+Get ready for my fashion show!
+The rug is rolled out. Here we go!
+Let me show you what I'm wearing.
+
+[fashion.pose]
+Ta-daa!
+So, how do I look?
+And another pose!
+Turn around, show it off, nice and elegant.
+Chic, chic, chic!
+This outfit fits like a glove.
+I'm a model. A small one, but a model.
+One spin for the audience!
+
+[fashion.end]
+Thank you, thank you! Applause, please.
+That was my fashion show. I knew I could do it.
+Curtain! That was tiring, but lovely.
+Okay, that's enough fashion for today.
+
+[build.chair]
+A chair! Now I can finally sit down.
+I'm setting up a chair. There's plenty of room.
+
+[build.bench]
+A bench! Room for two if we squeeze in.
+I'm pushing a bench over. It's sturdy.
+
+[build.sofa]
+A sofa! The heart of every home.
+The sofa goes right here. I'll test it thoroughly later.
+
+[build.bed]
+My bed! The best place in the world.
+I'm setting up my bed. It's going to be so cozy.
+
+[build.blanket]
+A blanket, so it stays nice and warm.
+I'm spreading out a cuddly blanket. For emergencies.
+
+[build.table]
+A table! Now I can put things on it.
+The table goes in the middle. It fits perfectly here.
+
+[build.rug]
+A rug makes everything cozier right away.
+I'm rolling out a rug. Socks only, please.
+
+[build.bookshelf]
+A bookshelf! For all the stories I still want to read.
+The shelf is still empty. But that'll change.
+
+[build.lamp]
+A lamp, so it won't get dark.
+Let there be light! Here comes my floor lamp.
+
+[build.window]
+A window! Now I can look outside.
+I'm hanging up a window. Curious what the view is.
+
+[build.poster]
+A poster for the wall. No holes needed.
+The wall was so bare. Now it gets a poster.
+
+[build.clock]
+A clock! So I know what time it is.
+I'm hanging up a clock. Tick-tock, tick-tock.
+
+[build.plant]
+A houseplant! I'll take good care of it.
+The plant gets a nice spot. It's bright here.
+
+[build.flowerbed]
+A flower bed! It'll be colorful here soon.
+I'm digging around a bit. For a flower bed.
+
+[build.flower]
+A flower! That's exactly what was missing.
+I'm planting a flower. Grow nicely!
+
+[build.mushroom]
+A mushroom! I won't touch it though. You never know.
+A little mushroom pops up here. Cute, but not for eating.
+
+[build.snail]
+A snail! It's in no rush. Neither am I.
+Hello, little snail. You can live with me.
+
+[build.butterfly]
+A butterfly! I'm about to chase it.
+I'm letting a butterfly go. Fly, fly!
+
+[build.rainbow]
+A rainbow! No rain required, who cares.
+I'm painting a rainbow on the wall. More color is better.
+
+[build.campfire]
+A campfire! No marshmallows, but I have imagination.
+I'm stacking up some sticks. This will be a campfire.
+
+[build.fishtank]
+An aquarium! Now I have fish.
+I'm setting up an aquarium. Blub, blub.
+
+[build.catbasket]
+A little basket! Maybe a cat will drop by.
+I'm putting down a basket. In case of visitors.
+
+[build.fridge]
+A fridge! I hope it's not empty.
+The fridge goes in the corner. It hums nicely here.
+
+[build.tv]
+A TV! Time for movie night.
+I'm setting up the TV. Sharpness doesn't matter, as long as it's colorful.
+
+[build.radio]
+A radio! Music makes everything better.
+The radio goes here. I'll turn the knob very carefully.
+
+[build.easel]
+An easel! Now I'm becoming an artist.
+I'm setting up the easel. I'm about to start painting.
+
+[build.book]
+A book! I'm going to read it right away.
+I'm putting down a book. I wonder if it's exciting.
+
+[build.cup]
+A cup! Soon with something warm in it.
+I'm putting down a cup. It's still empty.
+
+[build.teapot]
+A teapot! Tea is coming right up.
+I'm putting down the teapot. I'll make us tea in a sec.
+
+[build.ball]
+A ball! Come on, let's play.
+I'm putting down a ball. I can't resist.
+
+[build.guitar]
+A guitar! I can't play much yet, but I practice.
+I'm leaning the guitar against the wall. Strumming soon.
+
+[build.wateringcan]
+A watering can! So the flowers don't get thirsty.
+I'm setting down the watering can. It's already full.
+
+[build.walkman]
+A portable tape player! Retro, I love it.
+I'm fetching the tape player. It sounds so wonderfully old.
+
+[build.cookies]
+Cookies! I didn't bake them, but I'll share.
+I'm putting out a plate of cookies. A few are already tested.
+
+[build.parcel]
+A parcel! What could be inside?
+I'm putting down a parcel. I'm so curious.
+
+[click.chair]
+The chair is comfy. Feel free to join me.
+Just a chair. But a good one!
+
+[click.bench]
+The bench is sturdy. It can take a lot.
+Sitting on the bench is great. Come join me.
+
+[click.sofa]
+The sofa is my favorite spot. Right after the bed.
+Nice sofa, huh? It's so soft.
+
+[click.bed]
+My bed! Where I sleep best.
+Beds are a truly brilliant invention.
+
+[click.blanket]
+The blanket is so soft. Want a corner of it?
+Cuddle blanket! For emergencies and snuggle moments only.
+
+[click.table]
+There's always something going on on the table.
+A table is useful. You can put things on it.
+
+[click.rug]
+The rug feels so soft under my feet.
+Rug: the floor, but cozy.
+
+[click.bookshelf]
+That's where my favorite books live. Read them all. Almost.
+Bookshelf! The best piece of furniture in the world.
+
+[click.lamp]
+The lamp makes evenings so cozy.
+Bright, but not too bright. Just right.
+
+[click.window]
+Look at what the weather's doing out there!
+I love looking out the window. There's so much to see.
+
+[click.poster]
+I like that poster. It looks so nice.
+A poster makes every wall better.
+
+[click.clock]
+Tick-tock. I'm not punctual, but the clock sure is.
+The clock helps me not lose track of time.
+
+[click.plant]
+The plant gets enough light, I think.
+I talk to it sometimes. It doesn't answer, but it grows.
+
+[click.flowerbed]
+More color will be growing here soon.
+I look after this bed with devotion.
+
+[click.flower]
+The flower smells lovely. In my imagination, anyway.
+Oh, it turned out so pretty.
+
+[click.mushroom]
+Don't eat it! Just look.
+The mushroom is cute, but I wouldn't taste it.
+
+[click.snail]
+The snail is in no hurry. I can learn from it.
+Hello, little snail! Where are you off to?
+
+[click.butterfly]
+The butterfly flutters so lightly. I'm jealous.
+A butterfly! Careful not to startle it.
+
+[click.rainbow]
+The rainbow is my favorite picture. So colorful!
+They say there's gold at the end of a rainbow. I bet it's cookies.
+
+[click.campfire]
+The fire crackles so nicely. Warms the soul too.
+Careful, hot! But so cozy.
+
+[click.fishtank]
+The fish swim in circles. Very relaxing.
+I love watching the fish blub.
+
+[click.catbasket]
+The basket is empty. For now.
+Will the cat come back? Surely.
+
+[click.fridge]
+There's surely something tasty left in the fridge.
+The fridge hums so soothingly.
+
+[click.tv]
+Watching TV in the evening is the best.
+Colorful pictures! I could watch for hours.
+
+[click.radio]
+Music! Go ahead and turn it up a bit.
+The radio sounds great. In my head, at least.
+
+[click.easel]
+The picture isn't finished yet. Artists need time.
+At the easel I feel like a real artist.
+
+[click.book]
+This book is exciting. I won't spoil anything.
+I like reading, always one chapter before bed.
+
+[click.cup]
+There was tea in that cup just now. Very good.
+The cup is my favorite piece. It has a tiny handle.
+
+[click.teapot]
+The pot is still warm. Want some tea?
+Teapot! The heart of every cozy room.
+
+[click.ball]
+The ball wants to be played with. Toss it!
+Ball! I'm excited right away.
+
+[click.guitar]
+The guitar still sounds off. But I practice.
+Guitar! I only know three chords. But with feeling.
+
+[click.wateringcan]
+The can is half full. Or half empty. Whatever.
+That's for watering the flowers. I'm a hard-working gardener.
+
+[click.walkman]
+The thing is old, but the music is good.
+Tape in, headphones on, world off.
+
+[click.cookies]
+The cookies are for everyone. I'll still save a few.
+Mmm, the cookies smell so good. Take one.
+
+[click.parcel]
+May I open it yet? I'm so excited.
+A parcel. I love surprises.
+
+[kw.greeting]
+hallo
+hi
+hey
+moin
+servus
+huhu
+guten morgen
+guten tag
+guten abend
+hello
+good morning
+good evening
+good afternoon
+howdy
+yo
+na du
+grüß dich
+hiya
+hey there
+morning
+
+[kw.farewell]
+tschüss
+tschüs
+tschau
+ciao
+bis später
+bis bald
+gute nacht
+bis morgen
+bye
+goodbye
+good night
+see you
+see ya
+cya
+mach's gut
+bis dann
+later
+see you later
+take care
+gn
+
+[kw.thanks]
+danke
+dankeschön
+vielen dank
+thanks
+thank you
+thx
+merci
+dankesehr
+ty
+cheers
+much appreciated
+
+[kw.praise]
+toll
+super
+klasse
+prima
+großartig
+wunderbar
+cool
+great
+awesome
+amazing
+nice
+lovely
+gut gemacht
+well done
+bravo
+cute
+süß
+niedlich
+schön
+good job
+fantastic
+wonderful
+adorable
+
+[kw.insult]
+doof
+dumm
+blöd
+hässlich
+stupid
+idiot
+ugly
+dummkopf
+nervig
+annoying
+dumb
+scheiße
+trottel
+loser
+hau ab
+go away
+shut it
+useless
+hate you
+bad
+
+[kw.quiet]
+leise
+ruhe
+psst
+sei still
+halt den mund
+shut up
+quiet
+silence
+stör mich nicht
+stille
+be quiet
+do not disturb
+dnd
+ruhig
+hush
+stay quiet
+not now
+
+[kw.love]
+liebe
+lieb dich
+ich liebe dich
+hab dich lieb
+love you
+i love you
+love
+luv u
+mag dich
+like you
+i like you
+schatz
+herzchen
+sweetheart
+darling
+adore you
