@@ -64,48 +64,48 @@ Der Client (`src/llm.c`, `src/main.c`, `src/prompt.c`, `src/cmd.c`) verhält sic
 ### M0 – Gerüst
 - [x] Client analysiert (Protokoll, Ereignisse, Physik, Vokabular)
 - [x] Entwicklungsumgebung: Client gebaut, Headless-Rendering funktioniert
-- [~] Repo-Struktur, TODO.md, README, pyproject
-- [ ] Erster Push
+- [x] Repo-Struktur, TODO.md, README, pyproject
+- [x] Erster Push
 
 ### M1 – Fundament + Ollama-Fassade
-- [ ] `dsl.py` – Python-Port der Prop-Zeichensprache (Parser, Linter, Bounding-Box, Spiegeln)
-- [ ] `vocab.py` – Emotionen/Posen/Animationen/Garderobe (Default + aus System-Prompt)
-- [ ] `world_model.py` – virtueller Client-Zustand (parse `[world]`, `apply(cmd)`, `describe()`)
-- [ ] `protocol.py` – Anfrage → Systeminfo + Weltzustand + Ereignisse
-- [ ] `script.py` – Script-Builder mit Validierung und idempotenten Übergängen
-- [ ] `ollama_api.py` – `/`, `/api/version`, `/api/tags`, `/api/show`, `/api/ps`, `/api/chat`, `/api/generate`,
+- [x] `dsl.py` – Python-Port der Prop-Zeichensprache (Parser, Linter, Bounding-Box, Spiegeln)
+- [x] `vocab.py` – Emotionen/Posen/Animationen/Garderobe (Default + aus System-Prompt)
+- [x] `world_model.py` – virtueller Client-Zustand (parse `[world]`, `apply(cmd)`, `describe()`)
+- [x] `protocol.py` – Anfrage → Systeminfo + Weltzustand + Ereignisse
+- [x] `script.py` – Script-Builder mit Validierung und idempotenten Übergängen
+- [x] `ollama_api.py` – `/`, `/api/version`, `/api/tags`, `/api/show`, `/api/ps`, `/api/chat`, `/api/generate`,
       `/api/pull`, `/api/delete`, `/api/embed*`, OpenAI-kompatibel `/v1/models`, `/v1/chat/completions`
-- [ ] CLI (`python -m roommate_server`), Banner, Logging, Port-belegt-Hinweis
-- [ ] Test: echter Client (`--headless … --model …`) gegen den Server
+- [x] CLI (`python -m roommate_server`), Banner, Logging, Port-belegt-Hinweis
+- [x] Test: echter Client (`--headless … --model …`) gegen den Server
 
 ### M2 – Content
-- [ ] Loader für `.lines`-Dateien (Pools, Platzhalter, Anti-Wiederholung, Sprachfallback)
-- [ ] `de.lines` und `en.lines` (Schlüsselschema siehe `docs/AUTHORING.md`)
-- [ ] Stichwort-Erkennung (Gruß, Abschied, Dank, Lob, Beleidigung, Frage, „Ruhe!“, Liebe)
-- [ ] Tests: Schlüssel-Parität de/en, Längenlimit (≤ 100 Zeichen), keine Zeilenumbrüche
+- [x] Loader für `.lines`-Dateien (Pools, Platzhalter, Anti-Wiederholung, Sprachfallback)
+- [x] `de.lines` und `en.lines` (Schlüsselschema siehe `docs/AUTHORING.md`)
+- [x] Stichwort-Erkennung (Gruß, Abschied, Dank, Lob, Beleidigung, Frage, „Ruhe!“, Liebe)
+- [x] Tests: Schlüssel-Parität de/en, Längenlimit (≤ 100 Zeichen), keine Zeilenumbrüche
 
 ### M3 – Props
-- [ ] Prop-Registry, Varianten, Spiegelung, Layout-Planer (x-Positionen ohne Überlappung)
-- [ ] Möbel: chair bench sofa bed table rug bookshelf lamp window poster clock
-- [ ] Deko/Natur: plant flowerbed flower mushroom snail butterfly rainbow campfire fishtank catbasket tv radio easel fridge
-- [ ] Haltbares: book cup teapot ball guitar wateringcan walkman cookies parcel
-- [ ] Render-Kontaktbogen mit dem echten Client, visuelle Prüfung jedes Props
+- [x] Prop-Registry, Varianten, Spiegelung, Layout-Planer (x-Positionen ohne Überlappung)
+- [x] Möbel: chair bench sofa bed table rug bookshelf lamp window poster clock
+- [x] Deko/Natur: plant flowerbed flower mushroom snail butterfly rainbow campfire fishtank catbasket tv radio easel fridge
+- [x] Haltbares: book cup teapot ball guitar wateringcan walkman cookies parcel
+- [x] Render-Kontaktbogen mit dem echten Client, visuelle Prüfung jedes Props
 
 ### M4 – Gehirn
-- [ ] Mind (Energie, Laune, Zuneigung, Genervtheit, Tageszeit, Wochentag, Ruhemodus)
-- [ ] FSM: BOOT → SCENARIO → LIFE ⇄ ACTIVITY, SLEEP, SULK, REACTION, Late-Join („Gehirn-Neustart“)
-- [ ] Aktivitäts-Framework (Schritte, Wiederholung, Abbruch/Fortsetzen, Cooldowns, Gewichte)
-- [ ] ~30 Aktivitäten (siehe Liste unten)
-- [ ] ≥ 8 Startszenarien
-- [ ] Reaktionen: user says / petted / poked / picked up / put down / clicked prop / mouse near / nudge
-- [ ] `random event:`-Texte des Clients erkennen und passend umsetzen (Blume, Schmetterling, Regen, Paket, Musik, Ball, …)
+- [x] Mind (Energie, Laune, Zuneigung, Genervtheit, Tageszeit, Wochentag, Ruhemodus)
+- [x] FSM: BOOT → SCENARIO → LIFE ⇄ ACTIVITY, SLEEP, SULK, REACTION, Late-Join („Gehirn-Neustart“)
+- [x] Aktivitäts-Framework (Schritte, Wiederholung, Abbruch/Fortsetzen, Cooldowns, Gewichte)
+- [x] ~30 Aktivitäten (siehe Liste unten)
+- [x] ≥ 8 Startszenarien
+- [x] Reaktionen: user says / petted / poked / picked up / put down / clicked prop / mouse near / nudge
+- [x] `random event:`-Texte des Clients erkennen und passend umsetzen (Blume, Schmetterling, Regen, Paket, Musik, Ball, …)
 
 ### M5 – Qualität & Doku
-- [ ] Offline-Simulator + Invarianten (gültige Befehle, Prop-Limit, keine Zustandskonflikte)
-- [ ] Render-Session mit echtem Client (Szenarien als PNG-Serie ansehen)
-- [ ] `docs/AUTHORING.md` (Aktivitäten, Props, Content erweitern), `docs/PROTOCOL.md` (Ollama-Fassade)
-- [ ] GitHub-Actions-Workflow (Tests auf 3.9–3.13)
-- [ ] README final, Start-Skripte (`start.sh`, `start.bat`)
+- [x] Offline-Simulator + Invarianten (gültige Befehle, Prop-Limit, keine Zustandskonflikte)
+- [x] Render-Session mit echtem Client (Szenarien als PNG-Serie ansehen)
+- [x] `docs/AUTHORING.md` (Aktivitäten, Props, Content erweitern), `docs/PROTOCOL.md` (Ollama-Fassade)
+- [x] GitHub-Actions-Workflow (Tests auf 3.9–3.13)
+- [x] README final, Start-Skripte (`start.sh`, `start.bat`)
 
 ## Aktivitäten (Zielliste)
 
@@ -133,3 +133,10 @@ Sporttag · Nachteule (· Geburtstag?)
 * [?] Zeitzone: es zählt die lokale Serverzeit (Tageszeit/Wochenende steuern Szenarienwahl und Schlafbedarf).
 * [?] Persistenz der Session über Server-Neustarts (JSON-Datei) – nur falls gewünscht.
 * [?] Eigene Sprachen: `content/<lang>.lines` kopieren und übersetzen.
+
+## Offen nach dem ersten vollständigen Stand
+
+* [ ] Echter Client Stunden am Stück gegen den Server laufen lassen (Langzeittest mit realen Wartezeiten)
+* [ ] Sofa/TV-Ausrichtung (Blickrichtung) im Render prüfen, ggf. Layout verfeinern
+* [ ] Gehaltene Gitarre überdeckt teilweise die Figur (Prop-Feinschliff), `plaid`-Decke
+* [ ] Weitere Szenarien (Geburtstag, Umzugskartons, Lesenacht) und Sprachen
